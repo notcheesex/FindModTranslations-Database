@@ -1,5 +1,5 @@
 {
-  "version": 1790500823,
+  "version": 1790520973,
   "updatedAt": "2026-09-27",
   "language": "Russian",
   "aliases": [
@@ -226,6 +226,26 @@
         "gameVersions": [
           "1.3",
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "<color=#FF0000>CENSORED</color>",
+      "packageId": "local.rimworld.censoredstandalone",
+      "steamId": "3805649781",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805649781",
+      "authors": "Local standalone design",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "<color=#FF0000> CENSORED </color> [RUS] [РУС]",
+        "packageId": "Micharduio.local.rimworld.censoredstandalone",
+        "steamId": "3808399633",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808399633",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -541,6 +561,26 @@
       }
     },
     {
+      "name": "[AV] Kosmian Xenotype",
+      "packageId": "Veltaris.Kosmian",
+      "steamId": "3774474578",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774474578",
+      "authors": "Veltaris",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "[AV] Kosmian Xenotype [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.Veltaris.Kosmian",
+        "steamId": "3790901817",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790901817",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "[AV] Mechanoid orbital traders",
       "packageId": "veltaris.mechcrate",
       "steamId": "3172198798",
@@ -605,7 +645,19 @@
           "1.8",
           "1.9"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "[AV] Space Solar Panels rus",
+          "packageId": "condotier.Veltaris.SpaceSolar",
+          "steamId": "3790313769",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790313769",
+          "authors": "condotier",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "[Aya]Enforcer Boss",
@@ -965,6 +1017,30 @@
       }
     },
     {
+      "name": "[FM] Apparels and Weapons Fixes",
+      "packageId": "Farxmai2.ApparelFixes",
+      "steamId": "3222566093",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3222566093",
+      "authors": "Farxmai2",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "[FM] Apparels and Weapons Fixes [RU]",
+        "packageId": "rimtranslate.Farxmai2.ApparelFixes",
+        "steamId": "3806875636",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806875636",
+        "authors": "RimTranslateBot",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "[FM] DBH Addon: Expanded Pack",
       "packageId": "farxmai2.dbh.expanded",
       "steamId": "3125246043",
@@ -1169,6 +1245,28 @@
           "1.3",
           "1.4",
           "1.5"
+        ]
+      }
+    },
+    {
+      "name": "[GEV]Mechanoid mobile artillery",
+      "packageId": "gev.mechmobileartillery1",
+      "steamId": "3020746666",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3020746666",
+      "authors": "AI \"Harbinger\"",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -1732,6 +1830,26 @@
       }
     },
     {
+      "name": "[MAP]机械族指挥官 Mechanoid Commander（1.6）",
+      "packageId": "xyzf.mechanoidcommander",
+      "steamId": "3654965005",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3654965005",
+      "authors": "星羽枝繁",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MechanoidCommander_rus",
+        "packageId": "errantemexorcista.mechanoidcommanderrussian",
+        "steamId": "3782724273",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782724273",
+        "authors": "Errantem Exorcista",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "[Meow] Online Shop",
       "steamId": "3351722359",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3351722359",
@@ -1986,6 +2104,28 @@
         "steamId": "3336407254",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3336407254",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "[Og] Repair Your Gear",
+      "packageId": "og.repair.your.gear",
+      "steamId": "3513376486",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3513376486",
+      "authors": "Oganesson",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "[Og] Repair Your Gear [RU]",
+        "packageId": "pelmen.Repair.Your.GearRU",
+        "steamId": "3782377122",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782377122",
+        "authors": "pelmen_s_avgana",
         "gameVersions": [
           "1.5",
           "1.6"
@@ -2416,6 +2556,30 @@
       ]
     },
     {
+      "name": "[RH2] Faction: Utilitarian",
+      "packageId": "rh2.faction.utilitarian",
+      "steamId": "2942350062",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2942350062",
+      "authors": "Chicken Plucker",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "[RH2] Faction Utilitarian [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.RH2.Faction.Utilitarian",
+        "steamId": "3790709887",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790709887",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "[RH2] Faction: V.O.I.D.",
       "packageId": "rh2.faction.void",
       "steamId": "2883208829",
@@ -2757,6 +2921,26 @@
       ]
     },
     {
+      "name": "[sbz] Bookcase",
+      "packageId": "sbz.Bookcase",
+      "steamId": "3789304104",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104",
+      "authors": "seobongzu",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "[sbz] Bookcase [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.sbz.Bookcase",
+        "steamId": "3790814495",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790814495",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "[sbz] Cryogenic Tank",
       "packageId": "sbz.cryogenictank",
       "steamId": "3517096449",
@@ -2816,6 +3000,37 @@
           ]
         },
         {
+          "name": "[sbz] Fridge [Русификатор by sup_stark]",
+          "packageId": "sup.stark.russian.sbz.NeatStorageFridge",
+          "steamId": "3791048937",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791048937",
+          "authors": "sup_stark",
+          "gameVersions": [
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
+          "name": "[sbz] Fridge rus",
+          "packageId": "LEF.RU.SBZNeatStorageFridge",
+          "steamId": "3777691889",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777691889",
+          "authors": "Leftarion",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
+        {
+          "name": "[sbz] Fridge RUS",
+          "packageId": "neuromanser.sbzfridge.rus",
+          "steamId": "3796008682",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796008682",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
+        {
           "name": "[sbz] pack [RU]",
           "packageId": "sbz.pack.ru",
           "steamId": "3655388627",
@@ -2851,6 +3066,27 @@
       },
       "alternatives": [
         {
+          "name": "[sbz] Gravship Storage rus",
+          "packageId": "LEF.RU.SBZGravshipStorage",
+          "steamId": "3777691306",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777691306",
+          "authors": "Leftarion",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
+        {
+          "name": "[sbz] Gravship Storage [Русификатор by sup_stark]",
+          "packageId": "sup.stark.russian.sbz.GravshipStorage",
+          "steamId": "3791051710",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791051710",
+          "authors": "sup_stark",
+          "gameVersions": [
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
           "name": "Adaptive Storage Mod Repository [RUS] [РУС]",
           "packageId": "micharduio.adaptive.storage.repository",
           "steamId": "3631031082",
@@ -2876,6 +3112,69 @@
       ]
     },
     {
+      "name": "[sbz] Mechanoid Bench 1",
+      "packageId": "JGH.MechanoidBench1",
+      "steamId": "2116537544",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544",
+      "authors": "seobongzu",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "[sbz] Mechanoid Bench 1 rus",
+        "packageId": "LEF.RU.SBZBench1",
+        "steamId": "3777121504",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777121504",
+        "authors": "Leftarion",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "[sbz] Mechanoid Bench 2",
+      "packageId": "JGH.MechanoidBench2",
+      "steamId": "2521636816",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816",
+      "authors": "seobongzu",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "[sbz] Mechanoid Bench 2 rus",
+        "packageId": "LEF.RU.SBZBench2",
+        "steamId": "3776562217",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776562217",
+        "authors": "Leftarion",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "[sbz] Mechanoid Bench 3",
+      "packageId": "JGH.MechanoidBench3",
+      "steamId": "2793336382",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2793336382",
+      "authors": "seobongzu",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "[sbz] Mechanoid Bench 3 rus",
+        "packageId": "LEF.RU.SBZBench3",
+        "steamId": "3776302563",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776302563",
+        "authors": "Leftarion",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "[sbz] Neat Storage",
       "packageId": "sbz.neatstorage",
       "steamId": "3416243474",
@@ -2898,6 +3197,27 @@
         ]
       },
       "alternatives": [
+        {
+          "name": "[sbz] Neat Storage rus",
+          "packageId": "LEF.RU.SBZNeatStorage",
+          "steamId": "3777691501",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777691501",
+          "authors": "Leftarion",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
+        {
+          "name": "[sbz] Neat Storage [Русификатор by sup_stark]",
+          "packageId": "sup.stark.russian.sbz.NeatStorage",
+          "steamId": "3791050900",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791050900",
+          "authors": "sup_stark",
+          "gameVersions": [
+            "1.5",
+            "1.6"
+          ]
+        },
         {
           "name": "Коллекция русских переводов RusPack",
           "packageId": "dmitry6.RusPack",
@@ -2936,7 +3256,19 @@
           "1.5",
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "[sbz] Workbench Shelf rus",
+          "packageId": "LEF.RU.SBZNeatStorageWorkbenchShelf",
+          "steamId": "3777692133",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777692133",
+          "authors": "Leftarion",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "[SCT] Blight Response | Work Type: Blight Cut",
@@ -3185,6 +3517,26 @@
           "1.7",
           "1.8",
           "1.9"
+        ]
+      }
+    },
+    {
+      "name": "[TW1.6]Neo-Retro Haus Furniture",
+      "packageId": "TW.NRH.Furniture",
+      "steamId": "3672585333",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672585333",
+      "authors": "TangW(堂丸)",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "[TW1.6]新复古家居 Neo-Retro Haus Furniture [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.TW.NRH.Furniture",
+        "steamId": "3793255784",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3793255784",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -3530,6 +3882,28 @@
       }
     },
     {
+      "name": "Absolutely More Cannons (Continued)",
+      "packageId": "zal.AbMoCa",
+      "steamId": "2936756351",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2936756351",
+      "authors": "Zaljerem",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Absolutely More Cannons — Русская локализация",
+        "packageId": "wildtoxic.absolutelymorecannons.russian",
+        "steamId": "3778929137",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778929137",
+        "authors": "WildToxic",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Abstract Armaments",
       "steamId": "3748524217",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3748524217",
@@ -3783,7 +4157,19 @@
           "1.5",
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Adaptive Storage Framework — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.3033901359",
+          "steamId": "3803465496",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803465496",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Addie's Mantles and Cloaks",
@@ -3864,6 +4250,31 @@
           "1.3",
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Advanced Chemfuel Generator",
+      "packageId": "Meltup.AdvancedChemfuelGenerator",
+      "steamId": "1676647449",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1676647449",
+      "authors": "Meltup",
+      "gameVersions": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Advanced Chemfuel Generator RUS",
+        "packageId": "neuromanser.advancedchemfuelgenerator.rus",
+        "steamId": "3796010659",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796010659",
+        "authors": "neuromanser",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -3980,6 +4391,26 @@
         "authors": "Sinoptick",
         "gameVersions": [
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Agility: Movement Abilities",
+      "packageId": "alt4s.Agility",
+      "steamId": "3769252685",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3769252685",
+      "authors": "alt4s",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Agility: Movement Abilities [RU]",
+        "packageId": "pelmen.AgilityRU",
+        "steamId": "3781488820",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781488820",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -4227,7 +4658,19 @@
           "1.5",
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Alpha Animals RUS",
+          "packageId": "neuromanser.alphaanimals.rus",
+          "steamId": "3796007476",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796007476",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Alpha Armoury",
@@ -4324,6 +4767,16 @@
           "gameVersions": [
             "1.6",
             "1.5"
+          ]
+        },
+        {
+          "name": "Alpha Biomes RUS",
+          "packageId": "neuromanser.alphabiomes.rus",
+          "steamId": "3795188627",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795188627",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
           ]
         }
       ]
@@ -5003,6 +5456,30 @@
       }
     },
     {
+      "name": "Ancient Mech Armors",
+      "packageId": "aw.mech.helmets",
+      "steamId": "2899467256",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2899467256",
+      "authors": "Aelflead Wayne",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Ancient Mech Armors [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.aw.mech.helmets",
+        "steamId": "3797929146",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797929146",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Ancient mining industry",
       "packageId": "xmb.ancientminingindustry.mo",
       "steamId": "3141472661",
@@ -5021,6 +5498,28 @@
         "authors": "Kamikadza13",
         "gameVersions": [
           "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Ancient urban ruins",
+      "packageId": "xmb.ancienturbanruins.mo",
+      "steamId": "3316062206",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3316062206",
+      "authors": "MO",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Ancient urban ruins - Russian translation",
+        "packageId": "XMB.AncientUrbanrUins.MO.RussianTranslation",
+        "steamId": "3789151113",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789151113",
+        "authors": "MO (перевод: Claude)",
+        "gameVersions": [
           "1.5",
           "1.6"
         ]
@@ -5046,6 +5545,26 @@
           "1.3",
           "1.4",
           "1.5"
+        ]
+      }
+    },
+    {
+      "name": "Android Tiers Continued",
+      "packageId": "MaiconNeri.AndroidTiersContinued",
+      "steamId": "3711019495",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3711019495",
+      "authors": "Atlas, aRandomKiwi, Maicon Neri",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Android Tiers Continued — Russian Translation",
+        "packageId": "LeemonSun.AndroidTiers.Russian",
+        "steamId": "3786165468",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786165468",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -5374,6 +5893,26 @@
         "authors": "Nanamy",
         "gameVersions": [
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Animals at Work — Herding Dogs",
+      "packageId": "royaltea.animalsatwork.herding",
+      "steamId": "3766198296",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3766198296",
+      "authors": "Royal-Tea",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Animals at Work — Herding Dogs rus",
+        "packageId": "condotier.royaltea.animalsatwork.herding",
+        "steamId": "3789231434",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789231434",
+        "authors": "condotier",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -5729,6 +6268,28 @@
       }
     },
     {
+      "name": "Archite Capsule Extractor",
+      "packageId": "zed.0xff.ArchiteCapsuleExtractor",
+      "steamId": "2959446434",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2959446434",
+      "authors": "zed_0xff",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "ArchoGacha",
       "packageId": "arquebus.archogacha",
       "steamId": "3218793214",
@@ -5941,6 +6502,26 @@
       }
     },
     {
+      "name": "Arsenal - Orbital Security",
+      "packageId": "ICC.AOV.OSEC",
+      "steamId": "3688808936",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3688808936",
+      "authors": "IcyCheeseCake",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Arsenal - Orbital Security Russian",
+        "packageId": "UnFunny.ArsenalOrbitalSecurity",
+        "steamId": "3796126588",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796126588",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Arsenal - The Juggernaut",
       "packageId": "icc.aov.indtjug",
       "steamId": "3637252587",
@@ -6130,6 +6711,27 @@
       }
     },
     {
+      "name": "Astro Repair Mechanoid",
+      "packageId": "ZaryuARM.Mod",
+      "steamId": "3255828040",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3255828040",
+      "authors": "Zaryulenko",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Astrofuel gear",
       "steamId": "3703688092",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3703688092",
@@ -6161,6 +6763,28 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3752630566",
         "authors": "Sinoptick",
         "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "At Your Service",
+      "packageId": "JustDonivin.AtYourService",
+      "steamId": "3775180367",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3775180367",
+      "authors": "Just Donivin",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "At Your Service",
+        "packageId": "leemonsun.atyourservice.russian",
+        "steamId": "3790559509",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790559509",
+        "authors": "Leemonsun",
+        "gameVersions": [
+          "1.5",
           "1.6"
         ]
       }
@@ -6539,6 +7163,16 @@
           "gameVersions": [
             "1.6"
           ]
+        },
+        {
+          "name": "Automatic Hydroponics RUS",
+          "packageId": "neuromanser.automatichydroponics.rus",
+          "steamId": "3797765604",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797765604",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
         }
       ]
     },
@@ -6860,6 +7494,40 @@
         "gameVersions": [
           "1.6"
         ]
+      },
+      "alternatives": [
+        {
+          "name": "Better Architect Menu Russian",
+          "packageId": "UnFunny.BetterArchitectMenu",
+          "steamId": "3808290714",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808290714",
+          "authors": "UnFunny",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Better Distress Call",
+      "packageId": "nalzurin.betterdistresscall",
+      "steamId": "3305489753",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3305489753",
+      "authors": "Nalzurin",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Better Distress Call Russian Language",
+        "packageId": "Nalzurin.RusBetterDistressCall",
+        "steamId": "3794835931",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794835931",
+        "authors": "yellows",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
       }
     },
     {
@@ -6985,6 +7653,28 @@
         "gameVersions": [
           "1.3",
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "Better Workbench Management Complete",
+      "packageId": "s1.bwbmlocalcomplete",
+      "steamId": "3510315161",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3510315161",
+      "authors": "Falconne",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Better Workbench Management Complete Russian Translation",
+        "packageId": "LeemonSun.BetterWorkbenchManagementComplete.Russian",
+        "steamId": "3786196432",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786196432",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.5",
+          "1.6"
         ]
       }
     },
@@ -7501,6 +8191,26 @@
       }
     },
     {
+      "name": "Bill Doors' Weapon Jams! - 1.6 Temporary",
+      "packageId": "3HSTltd.Weapons.Jam",
+      "steamId": "3644149297",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3644149297",
+      "authors": "3HST Limited",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Bill Doors' Weapon Jams! [RU]",
+        "packageId": "pelmen.Weapons.JamRU",
+        "steamId": "3781501150",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781501150",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Bill Doors' Wolf Girl Gene",
       "packageId": "3hstltd.wolf.gene",
       "steamId": "2878104853",
@@ -7523,6 +8233,26 @@
       }
     },
     {
+      "name": "Bio Tab+",
+      "packageId": "Axolki.BioTabPlus",
+      "steamId": "3781978940",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781978940",
+      "authors": "Axolki",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Bio Tab+ — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3781978940",
+        "steamId": "3804220769",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804220769",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "BioCasket",
       "packageId": "riko.sarcophaguscontainer.biocasket",
       "steamId": "3538351795",
@@ -7537,6 +8267,50 @@
         "steamId": "3539571993",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3539571993",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Bioferrite napalm",
+      "packageId": "entig.bioferritenapalm",
+      "steamId": "3299064922",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3299064922",
+      "authors": "_進取科工_",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Bioferrite napalm [RU]",
+        "packageId": "pelmen.BioferritenapalmRU",
+        "steamId": "3783483938",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3783483938",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Biomes! Bees",
+      "packageId": "BiomesTeam.BiomesBees",
+      "steamId": "3745522952",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3745522952",
+      "authors": "The Biomes Mod Team",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Biomes! Bees [RU]",
+        "packageId": "pelmen.BiomesBeesRU",
+        "steamId": "3781581820",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781581820",
+        "authors": "pelmen_s_avgana",
         "gameVersions": [
           "1.6"
         ]
@@ -7968,6 +8742,30 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3567370175",
         "authors": "zlpnkm",
         "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Boats (Continued)",
+      "packageId": "zal.boats",
+      "steamId": "3017479589",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3017479589",
+      "authors": "Zaljerem",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Boats (Continued) [RU]",
+        "packageId": "zero.zal.boats",
+        "steamId": "3787347886",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787347886",
+        "authors": "zero",
+        "gameVersions": [
+          "1.4",
           "1.5",
           "1.6"
         ]
@@ -8637,6 +9435,26 @@
       }
     },
     {
+      "name": "Capture Expansion",
+      "packageId": "ferny.CaptureExpansion",
+      "steamId": "3787736781",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787736781",
+      "authors": "ferny",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Capture Expansion [RUS] [РУС]",
+        "packageId": "Micharduio.ferny.CaptureExpansion",
+        "steamId": "3792097310",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792097310",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Caravan Adventures",
       "packageId": "iforgotmysocks.caravanadventures",
       "steamId": "2558957509",
@@ -8990,6 +9808,28 @@
       }
     },
     {
+      "name": "Cats of the Rim",
+      "packageId": "bean.catsoftherim",
+      "steamId": "3277675776",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3277675776",
+      "authors": "Bean",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Cats of the Rim [RUS]",
+        "packageId": "Shestidesyatka60.bean.catsoftherim",
+        "steamId": "3805605647",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805605647",
+        "authors": "Shestidesyatka60",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Caveworld Flora Unleashed",
       "steamId": "3409043551",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3409043551",
@@ -9009,6 +9849,26 @@
         "gameVersions": [
           "1.2",
           "1.3"
+        ]
+      }
+    },
+    {
+      "name": "CE: Blast shock",
+      "packageId": "keshash.blastshock",
+      "steamId": "3633750416",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3633750416",
+      "authors": "Keshash",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "CE: Blast shock rus",
+        "packageId": "condotier.Keshash.BlastShock",
+        "steamId": "3790313915",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790313915",
+        "authors": "condotier",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -9079,6 +9939,28 @@
       }
     },
     {
+      "name": "CeleTech Subsonic Disruptor",
+      "packageId": "TOT.CeleTech.Sub.FBS",
+      "steamId": "3503450120",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3503450120",
+      "authors": "灵能罐头",
+      "gameVersions": [
+        "1.6",
+        "1.5"
+      ],
+      "translation": {
+        "name": "CeleTech Subsonic Disruptor rus",
+        "packageId": "TOT.CeleTech.Sub.FBS.senselessfearful",
+        "steamId": "3780990320",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780990320",
+        "authors": "senseless fearful",
+        "gameVersions": [
+          "1.6",
+          "1.5"
+        ]
+      }
+    },
+    {
       "name": "Celsius",
       "packageId": "garwel.celsius",
       "steamId": "2725863762",
@@ -9116,6 +9998,52 @@
         "steamId": "3770881512",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3770881512",
         "authors": "MarSes",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Character Editor",
+      "packageId": "void.charactereditor",
+      "steamId": "1874644848",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848",
+      "authors": "void",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Character Editor — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.1874644848",
+        "steamId": "3807830501",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807830501",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Character Editor Plus",
+      "packageId": "panghui.charactereditorplus",
+      "steamId": "3806070939",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806070939",
+      "authors": "PANGHUI",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Character Editor Plus [RUS] [РУС]",
+        "packageId": "Micharduio.panghui.charactereditorplus",
+        "steamId": "3808542457",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808542457",
+        "authors": "Micharduio",
         "gameVersions": [
           "1.6"
         ]
@@ -9230,7 +10158,19 @@
         "gameVersions": [
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "ChezhouLib rus",
+          "packageId": "senselessfearful.Chezhou.ChezhouLib.lib",
+          "steamId": "3783387674",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3783387674",
+          "authors": "senseless fearful",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Chicken Nests",
@@ -9541,6 +10481,26 @@
       }
     },
     {
+      "name": "Cloth Production",
+      "packageId": "regen.clothproduction",
+      "steamId": "3657439306",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3657439306",
+      "authors": "Regen",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Cloth Production [RU]",
+        "packageId": "pelmen.clothproductionRU",
+        "steamId": "3781490230",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781490230",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "CM Color Coded Mood Bar [1.1+]",
       "packageId": "crashm.colorcodedmoodbar.11",
       "steamId": "2006605356",
@@ -9689,7 +10649,19 @@
         "gameVersions": [
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Combat Extended RUS",
+          "packageId": "neuromanser.combatextended.rus",
+          "steamId": "3796010239",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796010239",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Combat Extended Armors",
@@ -9895,6 +10867,26 @@
       }
     },
     {
+      "name": "Combat: Healing Solutions",
+      "packageId": "Kas.CombatHealing",
+      "steamId": "3738229431",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3738229431",
+      "authors": "Kas",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Combat: Healing Solutions [RUS] [РУС]",
+        "packageId": "Micharduio.Kas.CombatHealing",
+        "steamId": "3804152637",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804152637",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Comigo's Majestic Trees",
       "packageId": "comigogames.textures.trees",
       "steamId": "2569541304",
@@ -9940,6 +10932,32 @@
           "1.3",
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Common Sense",
+      "packageId": "avilmask.commonsense",
+      "steamId": "1561769193",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193",
+      "authors": "avilmask",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Common Sense — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.1561769193",
+        "steamId": "3803878932",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803878932",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -10271,6 +11289,26 @@
       }
     },
     {
+      "name": "Craftable Mechanoid Chips",
+      "packageId": "skybluesky.craftablemechanoidchips",
+      "steamId": "3742629885",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3742629885",
+      "authors": "skybluesky",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Craftable Mechtech Chips and Cores",
       "packageId": "gg.craftablemechchips",
       "steamId": "2888969512",
@@ -10289,6 +11327,50 @@
         "authors": "Nevelian",
         "gameVersions": [
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "Crown & Coin - Medieval Mercenary Contracts",
+      "packageId": "crownandcoin.medievalmercenaries",
+      "steamId": "3777249356",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777249356",
+      "authors": "Just Donivin",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Crown & Coin - Medieval Mercenary Contracts",
+        "packageId": "leemonsun.crownandcoin.russian",
+        "steamId": "3790561349",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790561349",
+        "authors": "Leemonsun",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Crown and Council - Medieval Governance",
+      "packageId": "justdonivin.crownandcouncil",
+      "steamId": "3778774783",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778774783",
+      "authors": "Just Donivin",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Crown and Council - Medieval Governance",
+        "packageId": "leemonsun.crownandcouncil.russian",
+        "steamId": "3790561607",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790561607",
+        "authors": "Leemonsun",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -10577,6 +11659,32 @@
       }
     },
     {
+      "name": "Cut plants before building (Continued)",
+      "packageId": "mlie.cutplantsbeforebuilding",
+      "steamId": "3286376165",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3286376165",
+      "authors": "民火",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "CVN Mechanoid Warfare Core",
       "packageId": "shunthewitch.cvnmechanoidwarfarecore",
       "steamId": "3047564391",
@@ -10780,6 +11888,16 @@
             "1.5",
             "1.6"
           ]
+        },
+        {
+          "name": "Dark Ages : Beasts and Monsters RUS",
+          "packageId": "neuromanser.darkagesbeastsandmonsters.rus",
+          "steamId": "3800149832",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3800149832",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
         }
       ]
     },
@@ -10841,6 +11959,27 @@
         "gameVersions": [
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Dawn of a New Day",
+      "packageId": "alenDio.dawnofanewday",
+      "steamId": "3771580900",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3771580900",
+      "authors": "AlenDio",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Dawn of a New Day — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3771580900",
+        "steamId": "3803878920",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803878920",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -11116,8 +12255,10 @@
     },
     {
       "name": "Defensive Network",
+      "packageId": "wuhuansuiyue.defensivenetworkexpanded",
       "steamId": "3754128439",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3754128439",
+      "authors": "Wuhua Suiyue",
       "gameVersions": [
         "1.6",
         "1.5"
@@ -11132,7 +12273,20 @@
           "1.5",
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Defensive Network — Ukrainian / Russian (Eastern Ukraine) Translation",
+          "packageId": "vasswl.defensivenetwork.ua.ru.easternukraine.translation",
+          "steamId": "3794879577",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794879577",
+          "authors": "VASSWL",
+          "gameVersions": [
+            "1.5",
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Dellin's Milira Attire Expaned",
@@ -11450,6 +12604,26 @@
       }
     },
     {
+      "name": "Dignified Departure",
+      "packageId": "mrk.dignifieddeparture",
+      "steamId": "3790055136",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790055136",
+      "authors": "Marukun",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Dignified Departure [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.mrk.dignifieddeparture",
+        "steamId": "3800572502",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3800572502",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Dinosauria",
       "steamId": "1136958577",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1136958577",
@@ -11477,6 +12651,28 @@
       }
     },
     {
+      "name": "Diplomatic Marriage +",
+      "packageId": "Ionfrigate12345.DiplomaticMarriagePlus",
+      "steamId": "3222768517",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3222768517",
+      "authors": "Ionfrigate12345",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Diplomatic Marriage + [RU]",
+        "packageId": "zero.Ionfrigate12345.DiplomaticMarriagePlus",
+        "steamId": "3787335367",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787335367",
+        "authors": "zero",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Discoveries",
       "steamId": "3655992052",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3655992052",
@@ -11489,6 +12685,26 @@
         "steamId": "3770881822",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3770881822",
         "authors": "MarSes",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Disease Immunity Progress Tracker",
+      "packageId": "Lornath.DiseaseImmunityProgressTracker",
+      "steamId": "3659005144",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3659005144",
+      "authors": "Lornath",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Disease Immunity Progress Tracker [RU]",
+        "packageId": "pelmen.DiseaseImmunityProgressTrackerRU",
+        "steamId": "3783766748",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3783766748",
+        "authors": "pelmen_s_avgana",
         "gameVersions": [
           "1.6"
         ]
@@ -11836,6 +13052,26 @@
         "steamId": "3587884998",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3587884998",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Drafted Auto-Combat",
+      "packageId": "redmattis.autocombat",
+      "steamId": "3546270076",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3546270076",
+      "authors": "RedMattis",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Drafted Auto-Combat [RU]",
+        "packageId": "zero.RedMattis.AutoCombat",
+        "steamId": "3793678235",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3793678235",
+        "authors": "zero",
         "gameVersions": [
           "1.6"
         ]
@@ -12341,7 +13577,25 @@
           "1.4",
           "1.5"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Dubs Mint Menus Russian Translation",
+          "packageId": "LeemonSun.DubsMintMenus.Russian",
+          "steamId": "3786335669",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786335669",
+          "authors": "LeemonSun",
+          "gameVersions": [
+            "1.0",
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Dubs Mint Minimap",
@@ -13229,6 +14483,146 @@
       }
     },
     {
+      "name": "Empire Refactored",
+      "packageId": "Matathias.Empire",
+      "steamId": "3701480464",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3701480464",
+      "authors": "Matathias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Empire Refactored — Russian Translation",
+        "packageId": "LeemonSun.EmpireRefactored.Russian",
+        "steamId": "3786195294",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786195294",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Empire Refactored: Cities & Fields",
+      "packageId": "Matathias.Empire.UrbanRural",
+      "steamId": "3766589050",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3766589050",
+      "authors": "Matathias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Empire Refactored: Cities & Fields - Russian Translation",
+        "packageId": "LeemonSun.EmpireCitiesFields.Russian",
+        "steamId": "3787289066",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787289066",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Empire Refactored: Herds & Fisheries",
+      "packageId": "Matathias.Empire.AnimalHusbandry",
+      "steamId": "3751199226",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3751199226",
+      "authors": "Matathias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Empire Refactored: Herds & Fisheries - Russian Translation",
+        "packageId": "LeemonSun.EmpireHerdsFisheries.Russian",
+        "steamId": "3787288981",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787288981",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Empire Refactored: More Events",
+      "packageId": "Matathias.Empire.Events",
+      "steamId": "3751198980",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3751198980",
+      "authors": "Matathias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Empire Refactored: More Events - Russian Translation",
+        "packageId": "LeemonSun.EmpireMoreEvents.Russian",
+        "steamId": "3787288893",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787288893",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Empire Refactored: Outposts & Settlements",
+      "packageId": "Matathias.EmpireRefVOE",
+      "steamId": "3751199517",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3751199517",
+      "authors": "Matathias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Empire Refactored: Outposts & Settlements - Russian Translation",
+        "packageId": "LeemonSun.EmpireOutpostsSettlements.Russian",
+        "steamId": "3787288809",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787288809",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Empire Refactored: Routes & Resources",
+      "packageId": "Matathias.Empire.SupplyChain",
+      "steamId": "3766588636",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3766588636",
+      "authors": "Matathias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Empire Refactored: Routes & Resources - Russian Translation",
+        "packageId": "LeemonSun.EmpireRoutesResources.Russian",
+        "steamId": "3787289152",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787289152",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Empire Refactored: Specialists & Governors",
+      "packageId": "Matathias.Empire.Specialists",
+      "steamId": "3751199358",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3751199358",
+      "authors": "Matathias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Empire Refactored: Specialists & Governors - Russian Translation",
+        "packageId": "LeemonSun.EmpireSpecialistsGovernors.Russian",
+        "steamId": "3787288564",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787288564",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "EmptySet-A Milira Mechanic",
       "packageId": "EmptySet.MiliraMechanic",
       "steamId": "3679617724",
@@ -13304,6 +14698,26 @@
       ]
     },
     {
+      "name": "Engi race [1.6]",
+      "packageId": "Kot.LtfEngiRace",
+      "steamId": "3803832889",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803832889",
+      "authors": "Kot",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Engi race Russian language",
+        "packageId": "Kot.LtfEngiRace.Russian",
+        "steamId": "3804371859",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804371859",
+        "authors": "roulette",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Engine Industries",
       "packageId": "aoba.motorization.engine",
       "steamId": "3009527756",
@@ -13323,6 +14737,28 @@
         "gameVersions": [
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Enhanced Carrying Capacity",
+      "packageId": "Designer225.EnhancedCarryingCapacity",
+      "steamId": "2972540973",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2972540973",
+      "authors": "Designer225",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Enhanced Carrying Capacity — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.2972540973",
+        "steamId": "3804220779",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804220779",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -13584,6 +15020,26 @@
         "steamId": "3665945049",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3665945049",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Erin's Experiment (Expie)",
+      "packageId": "Erin.Expie",
+      "steamId": "3683718165",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683718165",
+      "authors": "Erin",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "[RU] Erin's Experiment (Expie)",
+        "packageId": "Erin.Expie.RU",
+        "steamId": "3789198638",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789198638",
+        "authors": "untitled9223",
         "gameVersions": [
           "1.6"
         ]
@@ -14227,6 +15683,26 @@
       }
     },
     {
+      "name": "Extinguisher Drone",
+      "packageId": "rabiosus.extinguisherdrone",
+      "steamId": "3555852714",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3555852714",
+      "authors": "rabiosus",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Extinguisher Drone [RU]",
+        "packageId": "pelmen.ExtinguisherDroneRU",
+        "steamId": "3784562181",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784562181",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Faction - Elves",
       "steamId": "3726293423",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3726293423",
@@ -14682,6 +16158,26 @@
       }
     },
     {
+      "name": "Fissionsalt Generator",
+      "packageId": "HyouSol.FissionSaltGenerator",
+      "steamId": "3701568823",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3701568823",
+      "authors": "HyouSol",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Fissionsalt Generator RUS",
+        "packageId": "neuromanser.fissionsaltgenerator.rus",
+        "steamId": "3796010946",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796010946",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Flickable Storage",
       "packageId": "mlie.flickablestorage",
       "steamId": "2497907804",
@@ -14770,6 +16266,16 @@
           "steamId": "3629756663",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3629756663",
           "authors": "Micharduio",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
+        {
+          "name": "Floor-Mounted Fuel Tanks rus",
+          "packageId": "condotier.quartz.floorstoragetanks",
+          "steamId": "3790314889",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790314889",
+          "authors": "condotier",
           "gameVersions": [
             "1.6"
           ]
@@ -14960,6 +16466,32 @@
           "1.2",
           "1.3",
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "Fortification Industrial - Citadel",
+      "packageId": "aoba.fortress.industrial.citadel",
+      "steamId": "2887532326",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2887532326",
+      "authors": "AobaKuma",
+      "gameVersions": [
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Русификатор для Fortification - Citadel",
+        "packageId": "SadOrange.Aoba.Fortress.Industrial.Citadel",
+        "steamId": "3777413754",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777413754",
+        "authors": "SadOrange",
+        "gameVersions": [
+          "1.3",
+          "1.4",
+          "1.5",
+          "1.6"
         ]
       }
     },
@@ -15428,6 +16960,48 @@
       }
     },
     {
+      "name": "Gene Ledger",
+      "packageId": "Zhuma.GeneLedger",
+      "steamId": "3673202834",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673202834",
+      "authors": "Zhuma",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Gene Ledger [RUS] [РУС]",
+        "packageId": "Micharduio.Zhuma.GeneLedger",
+        "steamId": "3784935807",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784935807",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Gene Menu",
+      "packageId": "zhuma.genemenu",
+      "steamId": "3403376552",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3403376552",
+      "authors": "Zhuma",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Gene Menu [RUS] [РУС]",
+        "packageId": "Micharduio.zhuma.genemenu",
+        "steamId": "3784936018",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784936018",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Gene-Ripper Gene",
       "packageId": "jaeger972.generippergene",
       "steamId": "3596481890",
@@ -15465,6 +17039,46 @@
         "authors": "Nanamy",
         "gameVersions": [
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Genepacks Injection",
+      "packageId": "TommasoBelluzzo.GenepacksInjection",
+      "steamId": "3784789591",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784789591",
+      "authors": "Tommaso Belluzzo",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Genepacks Injection [RUS] [РУС]",
+        "packageId": "Micharduio.TommasoBelluzzo.GenepacksInjection",
+        "steamId": "3784943687",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784943687",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Generally More Research",
+      "packageId": "ferny.generallymoreresearch",
+      "steamId": "3613068789",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3613068789",
+      "authors": "ferny",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Generally More Research [RU]",
+        "packageId": "pelmen.generallymoreresearch",
+        "steamId": "3784353168",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784353168",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -15618,6 +17232,26 @@
       }
     },
     {
+      "name": "Gerrymon's Misc Props: Graveyard",
+      "packageId": "GMMP.Graveyard",
+      "steamId": "3780458386",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780458386",
+      "authors": "Gerrymon",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Gerrymon's Misc Props: Graveyard [RUS]",
+        "packageId": "GMMP.Graveyard.Russian",
+        "steamId": "3782390088",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782390088",
+        "authors": "lpk23",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Gestalt Engine (Continued)",
       "steamId": "3392334612",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3392334612",
@@ -15635,6 +17269,28 @@
         "gameVersions": [
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Gestatable apocriton",
+      "packageId": "Rainezean.GestateApocriton",
+      "steamId": "3226030117",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3226030117",
+      "authors": "Rainezean",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -15840,6 +17496,26 @@
       ]
     },
     {
+      "name": "Glasma's Refugee Expectations",
+      "packageId": "glasma.refugeeexpectations",
+      "steamId": "3785120443",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3785120443",
+      "authors": "Glasma",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Glasma's Refugee Expectations rus",
+        "packageId": "condotier.glasma.refugeeexpectations",
+        "steamId": "3788609638",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3788609638",
+        "authors": "condotier",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Gloomy Dragonian race",
       "steamId": "2960593459",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2960593459",
@@ -15873,6 +17549,64 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Gnolls of the Rim",
+      "packageId": "bean.xeno.gnolls",
+      "steamId": "3526912716",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3526912716",
+      "authors": "Bean",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Gnolls of the Rim [RUS]",
+        "packageId": "Shestidesyatka60.bean.xeno.gnolls",
+        "steamId": "3803009465",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803009465",
+        "authors": "Shestidesyatka60",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Gnolls of the Rim - Russian",
+          "packageId": "bean.xeno.gnolls.russian",
+          "steamId": "3789718126",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789718126",
+          "authors": "Anasui",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Go Explore!",
+      "packageId": "albion.goexplore",
+      "steamId": "1814100216",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1814100216",
+      "authors": "Albion",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Go Explore! — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.1814100216",
+        "steamId": "3803465492",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803465492",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
     },
     {
       "name": "Goji's Fantasy Race: Merren",
@@ -15934,6 +17668,27 @@
         "authors": "cheesex",
         "gameVersions": [
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Goodwill Preview",
+      "packageId": "bluebird.goodwillpreview",
+      "steamId": "3695225114",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3695225114",
+      "authors": "bluebird",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Goodwill Preview — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3695225114",
+        "steamId": "3803300296",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803300296",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -16032,6 +17787,26 @@
       }
     },
     {
+      "name": "Gravship Cutscene Speed",
+      "packageId": "asunib.GravshipCutsceneSpeed",
+      "steamId": "3787398983",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787398983",
+      "authors": "asunib",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Gravship Cutscene Speed — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3787398983",
+        "steamId": "3804220772",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804220772",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Gravship Water Systems",
       "packageId": "tefnut.gravship.water.systems",
       "steamId": "3587768178",
@@ -16046,6 +17821,46 @@
         "steamId": "3589729358",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3589729358",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Grazing Area",
+      "packageId": "gguake.grazingarea",
+      "steamId": "3769685249",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3769685249",
+      "authors": "gguake",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Grazing Area Russian Language",
+        "packageId": "wrastee.russian.gguake.grazingarea",
+        "steamId": "3786834964",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786834964",
+        "authors": "WRASTEE",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "GreenOrdeal",
+      "packageId": "OAMF.GreenOrdeal",
+      "steamId": "3709740252",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709740252",
+      "authors": "Old Ass, MoFish",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "GreenOrdeal 绿色考验 [RUS] [РУС]",
+        "packageId": "Micharduio.OAMF.GreenOrdeal",
+        "steamId": "3800562885",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3800562885",
+        "authors": "Micharduio",
         "gameVersions": [
           "1.6"
         ]
@@ -16098,6 +17913,230 @@
       }
     },
     {
+      "name": "Grimworld 40,000 - Angels of Death",
+      "packageId": "happypurging.ageofdarkness",
+      "steamId": "3119816857",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3119816857",
+      "authors": "Clashgore, Odzmang, BlackMarket420, Tittymcswaggy, Alite, Abomination, Epsilon, Maxim, Samael, Con, Eridanus, atxmatt2510",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Grimworld 40,000 - Angels of Death RUS",
+        "packageId": "neuromanser.grimworldangelsofdeath.rus",
+        "steamId": "3796008293",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796008293",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GrimWorld 40,000 - Aspectus Imperialis",
+      "packageId": "Grimworld.AspectusImperialis",
+      "steamId": "3352097566",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3352097566",
+      "authors": "Clashgore, Alite, DogDough, Gerrymon, Sandwish, Razzberry",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "GrimWorld 40,000 - Aspectus Imperialis RUS",
+        "packageId": "neuromanser.grimworldaspectusimperialis.rus",
+        "steamId": "3796298006",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796298006",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GrimWorld 40,000 - Core Imperialis",
+      "packageId": "grimworld.core",
+      "steamId": "3018671708",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3018671708",
+      "authors": "Clashgore, Odzmang, BlackMarket420, Tittymcswaggy, Alite, Abomination, Epsilon, Maxim, Shun The Witch, Samael, Con, atxmatt2510",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "GrimWorld 40,000 - Core Imperialis RUS",
+        "packageId": "neuromanser.grimworldcoreimperialis.rus",
+        "steamId": "3796007773",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796007773",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GrimWorld 40,000 - Dead Men",
+      "packageId": "Grimworld.DeadMen",
+      "steamId": "3550734583",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3550734583",
+      "authors": "Clashgore, Eridanus, Jerry The Cultist, BlackMarket420, Abomination, Shun The Witch, Sophia Orr",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "GrimWorld 40,000 - Dead Men RUS",
+        "packageId": "neuromanser.grimworlddeadmen.rus",
+        "steamId": "3796298778",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796298778",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GrimWorld 40,000 - Framework",
+      "packageId": "grimworld.framework",
+      "steamId": "3119805903",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3119805903",
+      "authors": "Clashgore, Odzmang, BlackMarket420, Tittymcswaggy, Alite, Abomination, Epsilon, Maxim, Shun The Witch, Samael, Con, ThatHitmann, atxmatt2510",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "GrimWorld 40,000 - Framework RUS",
+        "packageId": "neuromanser.grimworldframework.rus",
+        "steamId": "3796299107",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796299107",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GrimWorld 40,000 - Hammer of the Imperium",
+      "packageId": "grimworld.astramilitarum",
+      "steamId": "3015391450",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3015391450",
+      "authors": "Clashgore, Odzmang, BlackMarket420, Tittymcswaggy, Alite, Abomination, Epsilon, Maxim, Shun The Witch, Samael, Con, atxmatt2510",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "GrimWorld 40,000 - Hammer of the Imperium RUS",
+        "packageId": "neuromanser.grimworldhammerimperium.rus",
+        "steamId": "3796008036",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796008036",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GrimWorld 40,000 - Masters of Mankind",
+      "packageId": "grimworld.HighestRulers",
+      "steamId": "3639007008",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3639007008",
+      "authors": "Clashgore, Abomination, Sandwish, KitchenSink, Alma_D, Serina, atxmatt2510",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "GrimWorld 40,000 - Masters of Mankind RUS",
+        "packageId": "neuromanser.grimworldmastersofmankind.rus",
+        "steamId": "3796299977",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796299977",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
       "name": "GrimWorld 40,000 - Regiments of Renown",
       "packageId": "grimworld.regimentsofrenown",
       "steamId": "3550744255",
@@ -16115,7 +18154,94 @@
         "gameVersions": [
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "GrimWorld 40,000 - Regiments of Renown RUS",
+          "packageId": "neuromanser.grimworldregimentsofrenown.rus",
+          "steamId": "3796300662",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796300662",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grimworld 40,000 - Scattered Sons",
+      "packageId": "grimworld.scatteredsons",
+      "steamId": "3390925031",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3390925031",
+      "authors": "Clashgore, Abomination, ThatHitmann, Tittymcswaggy, Samael, Con",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Grimworld 40,000 - Scattered Sons RUS",
+        "packageId": "neuromanser.grimworldscatteredsons.rus",
+        "steamId": "3796300884",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796300884",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GrimWorld 40,000 - Talons of the Emperor",
+      "packageId": "grimworld.talonoftheemperor",
+      "steamId": "3320940377",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3320940377",
+      "authors": "Clashgore, Tittymcswaggy, Alite, Abomination, sk4p3g04t, Sandwish",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "GrimWorld 40,000 - Talons of the Emperor RUS",
+        "packageId": "neuromanser.grimworldtalonsoftheemperor.rus",
+        "steamId": "3796301289",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301289",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Grimworld 40,000 RUS (full modpack)",
+          "packageId": "neuromanser.grimworldfull.rus",
+          "steamId": "3796301596",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796301596",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "GroThing",
@@ -16359,6 +18485,28 @@
       }
     },
     {
+      "name": "Hauts' Added Traits",
+      "packageId": "Hautarche.HautsTraits",
+      "steamId": "3422847391",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3422847391",
+      "authors": "Hautarche",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Hauts' Added Traits (RU)",
+        "packageId": "bambambambam.HautsTraitsRUS",
+        "steamId": "3808502530",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808502530",
+        "authors": "bambambambam",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "HC Creatures Continued",
       "packageId": "hc.creatures.1",
       "steamId": "3641332277",
@@ -16442,6 +18590,29 @@
         "authors": "Sinoptick",
         "gameVersions": [
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Hellsing ARMS Ultimate",
+      "packageId": "Baskerville.HellsingARMSUltimate",
+      "steamId": "2834801420",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2834801420",
+      "authors": "Baskerville",
+      "gameVersions": [
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Hellsing ARMS Ultimate (Russian Language)",
+        "packageId": "LeemonSun.HellsingARMSUltimate.Russian",
+        "steamId": "3787883285",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787883285",
+        "authors": "LeemonSun",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -16616,6 +18787,27 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Hospitality (Continued)",
+      "packageId": "orion.hospitality",
+      "steamId": "3509486825",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3509486825",
+      "authors": "Zaljerem",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Hospitality (Continued) — Russian Translation",
+        "packageId": "LeemonSun.HospitalityContinued.Russian",
+        "steamId": "3786761003",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786761003",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
     },
     {
       "name": "Hospitality: Casino",
@@ -16864,8 +19056,44 @@
           "gameVersions": [
             "1.6"
           ]
+        },
+        {
+          "name": "Humanoid Alien Races — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.839005762",
+          "steamId": "3807814478",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807814478",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
         }
       ]
+    },
+    {
+      "name": "Hunt for Me",
+      "packageId": "arandomkiwi.huntforme",
+      "steamId": "1593245720",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1593245720",
+      "authors": "aRandomKiwi",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Hunt for Me — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.1593245720",
+        "steamId": "3803465500",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803465500",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
     },
     {
       "name": "Huri",
@@ -16949,7 +19177,20 @@
         "gameVersions": [
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "I will be back rus",
+          "packageId": "condotier.HaiLuan.IWBB",
+          "steamId": "3790314545",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790314545",
+          "authors": "condotier",
+          "gameVersions": [
+            "1.5",
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Iana Ideology Storyteller",
@@ -17114,7 +19355,19 @@
           "1.8",
           "1.9"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Some Russian",
+          "packageId": "UnFunny.SomeRussian",
+          "steamId": "3780298344",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+          "authors": "UnFunny",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Improved Need Indicator",
@@ -17159,6 +19412,88 @@
         "steamId": "3552061513",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3552061513",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Industrial concrete",
+      "packageId": "aoba.fortress.industrial.concrete",
+      "steamId": "2888037450",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2888037450",
+      "authors": "AobaKuma",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Industrial concrete - Extension Patch",
+      "packageId": "Aoba.Fortress.Industrial.Concrete.Teddy.Extension.Patch",
+      "steamId": "3691243640",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3691243640",
+      "authors": "Teddy",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Industrial concrete - VFE-Factory Patch",
+      "packageId": "Aoba.Fortress.Industrial.Concrete.Teddy.Factory.patch",
+      "steamId": "3694130023",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3694130023",
+      "authors": "Teddy",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Info Card Plus",
+      "packageId": "kaamalauppias.infocardplus",
+      "steamId": "3776660810",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776660810",
+      "authors": "Kaamalauppias",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Info Card Plus — Russian Translation",
+        "packageId": "kaamalauppias.infocardplus.russian",
+        "steamId": "3778657704",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778657704",
+        "authors": "Translation by maksi",
         "gameVersions": [
           "1.6"
         ]
@@ -17329,6 +19664,26 @@
           "1.3",
           "1.4",
           "1.5"
+        ]
+      }
+    },
+    {
+      "name": "Instruments for Extinction",
+      "packageId": "ATMnou.exomech",
+      "steamId": "3789316911",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789316911",
+      "authors": "ATMnou",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Instruments for Extinction [RUS] [РУС]",
+        "packageId": "Micharduio.ATMnou.exomech",
+        "steamId": "3797835859",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797835859",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -17509,6 +19864,26 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3742654005",
         "gameVersions": [
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "ISEKAI RPG LEVELING",
+      "packageId": "jellycreative.isekaileveling",
+      "steamId": "3657580708",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3657580708",
+      "authors": "Jelly Creative",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "ISEKAI RPG LEVELING — Русский перевод",
+        "packageId": "wanrise.isekaileveling.russian",
+        "steamId": "3779800671",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779800671",
+        "authors": "Wanrise",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -17702,6 +20077,26 @@
       ]
     },
     {
+      "name": "Junk Shuttle",
+      "packageId": "antediluvianjunk.odyssey.transport.shuttle",
+      "steamId": "3587057721",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3587057721",
+      "authors": "Antediluvian",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Just cut it off! (Emergency Surgery)",
       "packageId": "dorely.emergencysurgery",
       "steamId": "2560133727",
@@ -17728,7 +20123,22 @@
           "1.8",
           "1.9"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Just cut it off! [RU]",
+          "packageId": "pelmen.EmergencySurgeryRU",
+          "steamId": "3782698718",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782698718",
+          "authors": "pelmen_s_avgana",
+          "gameVersions": [
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Just Help For Me",
@@ -18067,6 +20477,48 @@
       }
     },
     {
+      "name": "Knight and Squire",
+      "packageId": "justdonivin.knightandsquire",
+      "steamId": "3774572209",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774572209",
+      "authors": "Just Donivin",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Knight and Squire",
+        "packageId": "leemonsun.knightandsquire.russian",
+        "steamId": "3790561898",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790561898",
+        "authors": "Leemonsun",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Koi's Mech-Androids for 1.6",
+      "packageId": "quatch.Mechandroids",
+      "steamId": "3704669419",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3704669419",
+      "authors": "Zazquatch",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Kraltech Industries (1.6) (Continued)",
       "packageId": "kraltechindustries.nexus",
       "steamId": "3625664332",
@@ -18182,6 +20634,46 @@
       }
     },
     {
+      "name": "Lambda's Aztec Arsenal",
+      "packageId": "lambda.aztecarsenal",
+      "steamId": "3580062159",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3580062159",
+      "authors": "Lambda",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Lambda's Aztec Arsenal [RU]",
+        "packageId": "pelmen.aztecarsenalRU",
+        "steamId": "3784352407",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784352407",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Lambda's Wheatstraw",
+      "packageId": "lambda.Wheatstraw",
+      "steamId": "3724081907",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3724081907",
+      "authors": "Lambda",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Lambda's Wheatstraw [RU]",
+        "packageId": "pelmen.WheatstrawRU",
+        "steamId": "3784573450",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784573450",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Landing Tile Filter",
       "steamId": "3745223377",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3745223377",
@@ -18234,6 +20726,28 @@
         "steamId": "3573162913",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3573162913",
         "authors": "Xenomorphchyma",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "LC WhiteNight Mod",
+      "packageId": "doge.lobcowhitenight",
+      "steamId": "3299200277",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3299200277",
+      "authors": "Doge",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "LC WhiteNight Mod [RUS] [РУС]",
+        "packageId": "Micharduio.doge.LobCoWhiteNight",
+        "steamId": "3800568032",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3800568032",
+        "authors": "Micharduio",
         "gameVersions": [
           "1.5",
           "1.6"
@@ -18316,6 +20830,26 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Limbus Relic Weapons",
+      "packageId": "thekiborg.LimbusWeapons",
+      "steamId": "3793643834",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3793643834",
+      "authors": "thekiborg",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Limbus Relic Weapons [RUS] [РУС]",
+        "packageId": "Micharduio.thekiborg.LimbusWeapons",
+        "steamId": "3797765672",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797765672",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
     },
     {
       "name": "Little Critters",
@@ -18635,6 +21169,70 @@
       }
     },
     {
+      "name": "Maid and Master Relationship",
+      "packageId": "justdonivin.maidandmaster",
+      "steamId": "3773444506",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3773444506",
+      "authors": "JustDonivin",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Maid and Master Relationship",
+        "packageId": "leemonsun.maidandmaster.russian",
+        "steamId": "3790562144",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790562144",
+        "authors": "Leemonsun",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Maidnoids for Extinction",
+      "packageId": "ATMnou.maidnoidsforextinction",
+      "steamId": "3791086524",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791086524",
+      "authors": "ATMnou",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Maidnoids for Extinction [RUS] [РУС]",
+        "packageId": "Micharduio.ATMnou.maidnoidsforextinction",
+        "steamId": "3797836114",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797836114",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Maidnoids for Extinction - Origin",
+      "packageId": "ATMnou.maidnoidsforextinctionorigin",
+      "steamId": "3794996063",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794996063",
+      "authors": "ATMnou",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Maidnoids for Extinction - Origin [RUS] [РУС]",
+        "packageId": "Micharduio.ATMnou.maidnoidsforextinctionorigin",
+        "steamId": "3797851485",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797851485",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Make Anything Buildable",
       "packageId": "scorpio.makeanythingbuildable",
       "steamId": "2804579809",
@@ -18791,7 +21389,19 @@
           "1.4",
           "1.5"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Map Preview — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.2800857642",
+          "steamId": "3807814502",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807814502",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Marilyn the Mincho Worshipper Witch ~ HAR ver.",
@@ -18825,6 +21435,28 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Mark For Destruction",
+      "packageId": "kathanon.markfordestruction",
+      "steamId": "3011458316",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3011458316",
+      "authors": "kathanon",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
     },
     {
       "name": "Mark That Pawn",
@@ -19301,6 +21933,28 @@
       }
     },
     {
+      "name": "Mechanitor Burden",
+      "packageId": "Meteores.MechanitorBurden.MB",
+      "steamId": "3463426799",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3463426799",
+      "authors": "Meteores",
+      "gameVersions": [
+        "1.6",
+        "1.5"
+      ],
+      "translation": {
+        "name": "Mechanitor Burden - Russian Translation",
+        "packageId": "4ort.MechanitorBurden.RU",
+        "steamId": "3789877846",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789877846",
+        "authors": "Чёрт",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Mechanitor Encounters",
       "packageId": "makinglovetomy.warqueenmechwife.allnightlong",
       "steamId": "3417287863",
@@ -19338,6 +21992,30 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3621720061",
         "authors": "serzhuk",
         "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Mechanoid Engage Mode",
+      "packageId": "Ater.MechanoidEngageTerminatorMode",
+      "steamId": "3450898282",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3450898282",
+      "authors": "Ater",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Mechanoid Engage Mode rus",
+        "packageId": "condotier.Ater.MechanoidEngageTerminatorMode",
+        "steamId": "3790314703",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790314703",
+        "authors": "condotier",
+        "gameVersions": [
+          "1.4",
           "1.5",
           "1.6"
         ]
@@ -19404,6 +22082,30 @@
       ]
     },
     {
+      "name": "Mechanoid Recon Hive",
+      "packageId": "bx395.warhiveseries.mechreconhive",
+      "steamId": "2562716978",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2562716978",
+      "authors": "bx395",
+      "gameVersions": [
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Mechanoid Recon Hive Russian",
+        "packageId": "UnFunny.MechanoidReconHiveRussian",
+        "steamId": "3781756092",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781756092",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Mechanoid Upgrades",
       "packageId": "gogatio.mechanoidupgrades",
       "steamId": "3365118555",
@@ -19446,6 +22148,26 @@
       }
     },
     {
+      "name": "Mechanoids Extraordinaire (Continued) 2026",
+      "packageId": "Spino.MechanoidsExtraordinaire",
+      "steamId": "3789456933",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789456933",
+      "authors": "Spino",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Mechanoids Extraordinaire (Continued) Russian",
+        "packageId": "UnFunny.MechanoidsExtraordinaireContinuedRussian",
+        "steamId": "3781496039",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781496039",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Mechanoids: Total Warfare",
       "packageId": "nyar.nclvstw",
       "steamId": "3555799437",
@@ -19460,6 +22182,40 @@
         "steamId": "3560205424",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3560205424",
         "authors": "RavenBlindRage",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Mechanoids: Total Warfare. Русский перевод RUS",
+          "packageId": "Apofiy.NCLvsTW.RussianTranslation",
+          "steamId": "3774932199",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774932199",
+          "authors": "Apofiy",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mechlord Warcasket",
+      "packageId": "kierannkkt.mechlordwarcasket",
+      "steamId": "3087911691",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3087911691",
+      "authors": "Kierannkkt",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
         "gameVersions": [
           "1.6"
         ]
@@ -19670,6 +22426,31 @@
       }
     },
     {
+      "name": "Medieval Extras (Continued)",
+      "packageId": "satpyn.medievalextras",
+      "steamId": "3582426486",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3582426486",
+      "authors": "Satpyn",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Medieval Extras Rus",
+        "packageId": "Huta.translate.MedievalExtras",
+        "steamId": "3786043050",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786043050",
+        "authors": "Huta",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6",
+          "1.7"
+        ]
+      }
+    },
+    {
       "name": "Medieval Go-juice",
       "steamId": "2969927060",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2969927060",
@@ -19794,6 +22575,18 @@
       },
       "alternatives": [
         {
+          "name": "Medieval Overhaul — Russian Translation",
+          "packageId": "LeemonSun.MedievalOverhaul.Russian",
+          "steamId": "3786749272",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786749272",
+          "authors": "LeemonSun",
+          "gameVersions": [
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
           "name": "Medieval Overhaul - Rus",
           "packageId": "desertikk.DankPyon.Medieval.Overhaul",
           "steamId": "3468775931",
@@ -19859,6 +22652,26 @@
       }
     },
     {
+      "name": "Medieval Overhaul: House Ignivar",
+      "packageId": "BigT.HouseIgnivar",
+      "steamId": "3712538846",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3712538846",
+      "authors": "Big T",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Medieval Overhaul: House Ignivar — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3712538846",
+        "steamId": "3804220749",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804220749",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Medieval Overhaul: House Roxmont",
       "packageId": "dankpyon.medieval.overhaul.house.roxmont",
       "steamId": "3526042587",
@@ -19899,6 +22712,26 @@
         "gameVersions": [
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Medieval Transport",
+      "packageId": "crows.medievaltransport",
+      "steamId": "3560507606",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3560507606",
+      "authors": "Crow",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Medieval Transport Rus",
+        "packageId": "Huta.translate.MedievalTransport",
+        "steamId": "3786265363",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786265363",
+        "authors": "Huta",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -20297,6 +23130,26 @@
       ]
     },
     {
+      "name": "Milira:Wings of Democracy",
+      "packageId": "sleepycot.wingsofdemocracy",
+      "steamId": "3626456960",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3626456960",
+      "authors": "sleepycot",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Milira: Wings of Democracy - RU",
+        "packageId": "strelok.WingsOfDemocracyRU",
+        "steamId": "3808797397",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808797397",
+        "authors": "Strelok",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Milk Dragon",
       "steamId": "2643866412",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2643866412",
@@ -20407,6 +23260,779 @@
       }
     },
     {
+      "name": "MIM - WH40k Adeptus Ministorum",
+      "packageId": "emitbreaker.mim.wh40k.adeptusministorum",
+      "steamId": "3286403853",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3286403853",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Adeptus Ministorum RUS",
+        "packageId": "mimwh40k.ru.adeptusministorum",
+        "steamId": "3795141155",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795141155",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM - WH40k Augmetics",
+      "packageId": "emitbreaker.MIM.WH40k.WnG.Cybernetics",
+      "steamId": "3265314244",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3265314244",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Augmetics RUS",
+        "packageId": "mimwh40k.ru.augmetics",
+        "steamId": "3795141982",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795141982",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM - WH40k Core",
+      "packageId": "emitbreaker.MIM.WH40k.Core",
+      "steamId": "3092884094",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3092884094",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Core RUS",
+        "packageId": "mimwh40k.ru.core",
+        "steamId": "3795142453",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795142453",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM - WH40k Drugs and Consumables",
+      "packageId": "emitbreaker.MIM.WH40k.Drugs",
+      "steamId": "3267804861",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3267804861",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Drugs and Consumables RUS",
+        "packageId": "mimwh40k.ru.drugsconsumables",
+        "steamId": "3795142918",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795142918",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM - WH40k Ideology",
+      "packageId": "emitbreaker.MIM.WH40k.Ideology",
+      "steamId": "3159958781",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3159958781",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Ideology RUS",
+        "packageId": "mimwh40k.ru.ideology",
+        "steamId": "3795143948",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795143948",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM - WH40k Psycast",
+      "packageId": "emitbreaker.MIM.WH40k.Psycast",
+      "steamId": "3201589663",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3201589663",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Psycast RUS",
+        "packageId": "mimwh40k.ru.psycast",
+        "steamId": "3795145568",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795145568",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM - WH40k Royalty",
+      "packageId": "emitbreaker.MIM.WH40k.Royalty",
+      "steamId": "3159960928",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3159960928",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Royalty RUS",
+        "packageId": "mimwh40k.ru.royalty",
+        "steamId": "3795145922",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795145922",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM - WH40k Weapons",
+      "packageId": "emitbreaker.MIM.WH40k.Weapons",
+      "steamId": "3092891450",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3092891450",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM - WH40k Weapons RUS",
+        "packageId": "mimwh40k.ru.weapons",
+        "steamId": "3795146200",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795146200",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Adeptus Astartes Core",
+      "packageId": "emitbreaker.mim.wh40k.aa.core",
+      "steamId": "3521177525",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3521177525",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Adeptus Astartes Core RUS",
+        "packageId": "mimwh40k.ru.adeptusastartescore",
+        "steamId": "3795146531",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795146531",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Aeldari Core",
+      "packageId": "emitbreaker.mim.wh40k.ae.core",
+      "steamId": "3540126767",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3540126767",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Aeldari Core RUS",
+        "packageId": "mimwh40k.ru.aeldaricore",
+        "steamId": "3795146795",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795146795",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Armors of the Imperium",
+      "packageId": "emitbreaker.mim.wh40k.ig.core",
+      "steamId": "3520042541",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3520042541",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Armors of the Imperium RUS",
+        "packageId": "mimwh40k.ru.armorsimperium",
+        "steamId": "3795147055",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795147055",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Black Templars",
+      "packageId": "emitbreaker.mim.wh40k.aa.bt",
+      "steamId": "3596897145",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3596897145",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Black Templars RUS",
+        "packageId": "mimwh40k.ru.blacktemplars",
+        "steamId": "3795147355",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795147355",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Blood Angels",
+      "packageId": "emitbreaker.mim.wh40k.aa.ba",
+      "steamId": "3591694234",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3591694234",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Blood Angels RUS",
+        "packageId": "mimwh40k.ru.bloodangels",
+        "steamId": "3795147686",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795147686",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Carcharodons",
+      "packageId": "emitbreaker.mim.wh40k.aa.cc",
+      "steamId": "3598136108",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3598136108",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Carcharodons RUS",
+        "packageId": "mimwh40k.ru.carcharodons",
+        "steamId": "3795148006",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795148006",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Chaos Core",
+      "packageId": "emitbreaker.mim.wh40k.ch.core",
+      "steamId": "3521876626",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3521876626",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Chaos Core RUS",
+        "packageId": "mimwh40k.ru.chaoscore",
+        "steamId": "3795148269",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795148269",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Chaos Cult",
+      "packageId": "emitbreaker.mim.wh40k.csm.cc",
+      "steamId": "3521877843",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3521877843",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Chaos Cult RUS",
+        "packageId": "mimwh40k.ru.chaoscult",
+        "steamId": "3795148673",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795148673",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Crimson Fists",
+      "packageId": "emitbreaker.mim.wh40k.aa.cf",
+      "steamId": "3597467892",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3597467892",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Crimson Fists RUS",
+        "packageId": "mimwh40k.ru.crimsonfists",
+        "steamId": "3795148992",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795148992",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Dark Angels",
+      "packageId": "emitbreaker.mim.wh40k.aa.da",
+      "steamId": "3523050908",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3523050908",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Dark Angels RUS",
+        "packageId": "mimwh40k.ru.darkangels",
+        "steamId": "3795149238",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795149238",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Death Guard",
+      "packageId": "emitbreaker.mim.wh40k.csm.dg",
+      "steamId": "3589875505",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3589875505",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Death Guard RUS",
+        "packageId": "mimwh40k.ru.deathguard",
+        "steamId": "3795149483",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795149483",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Exodite Eldars",
+      "packageId": "emitbreaker.mim.wh40k.ae.ex",
+      "steamId": "3540126987",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3540126987",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Exodite Eldars RUS",
+        "packageId": "mimwh40k.ru.exoditeeldars",
+        "steamId": "3795149717",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795149717",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Fallen Angels",
+      "packageId": "emitbreaker.mim.wh40k.csm.fa",
+      "steamId": "3522019398",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522019398",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Fallen Angels RUS",
+        "packageId": "mimwh40k.ru.fallenangels",
+        "steamId": "3795149983",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795149983",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Genestealer Cult Core",
+      "packageId": "emitbreaker.mim.wh40k.gc.core",
+      "steamId": "3519953059",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3519953059",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Genestealer Cult Core RUS",
+        "packageId": "mimwh40k.ru.genestealercultcore",
+        "steamId": "3795150259",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795150259",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Holy Orders of the Emperor's Inquisition",
+      "packageId": "emitbreaker.mim.wh40k.ig.iq",
+      "steamId": "3520299050",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3520299050",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Holy Orders of the Emperor's Inquisition RUS",
+        "packageId": "mimwh40k.ru.inquisition",
+        "steamId": "3795150528",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795150528",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Imperial Fists",
+      "packageId": "emitbreaker.mim.wh40k.aa.if",
+      "steamId": "3540424719",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3540424719",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Imperial Fists RUS",
+        "packageId": "mimwh40k.ru.imperialfists",
+        "steamId": "3795150771",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795150771",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Iron Hands",
+      "packageId": "emitbreaker.mim.wh40k.aa.ih",
+      "steamId": "3596182844",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3596182844",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Iron Hands RUS",
+        "packageId": "mimwh40k.ru.ironhands",
+        "steamId": "3795150995",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795150995",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Necron Core",
+      "packageId": "emitbreaker.mim.wh40k.nc.core",
+      "steamId": "3517416016",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3517416016",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Necron Core RUS",
+        "packageId": "mimwh40k.ru.necroncore",
+        "steamId": "3795151281",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795151281",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Night Lords",
+      "packageId": "emitbreaker.mim.wh40k.csm.nl",
+      "steamId": "3523849162",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3523849162",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Night Lords RUS",
+        "packageId": "mimwh40k.ru.nightlords",
+        "steamId": "3795151559",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795151559",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Orks Core",
+      "packageId": "emitbreaker.mim.wh40k.ok.core",
+      "steamId": "3519938843",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3519938843",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Orks Core RUS",
+        "packageId": "mimwh40k.ru.orkscore",
+        "steamId": "3795151862",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795151862",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Raven Guard",
+      "packageId": "emitbreaker.mim.wh40k.aa.rg",
+      "steamId": "3524953734",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524953734",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Raven Guard RUS",
+        "packageId": "mimwh40k.ru.ravenguard",
+        "steamId": "3795152103",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795152103",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Salamanders",
+      "packageId": "emitbreaker.mim.wh40k.aa.sa",
+      "steamId": "3592231209",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3592231209",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Salamanders RUS",
+        "packageId": "mimwh40k.ru.salamanders",
+        "steamId": "3795152406",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795152406",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Sautekh",
+      "packageId": "emitbreaker.mim.wh40k.nc.sa",
+      "steamId": "3517419656",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3517419656",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Sautekh RUS",
+        "packageId": "mimwh40k.ru.sautekh",
+        "steamId": "3795152656",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795152656",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Space Wolves",
+      "packageId": "emitbreaker.mim.wh40k.aa.sw",
+      "steamId": "3529258485",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3529258485",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Space Wolves RUS",
+        "packageId": "mimwh40k.ru.spacewolves",
+        "steamId": "3795152904",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795152904",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Szarekhan",
+      "packageId": "emitbreaker.mim.wh40k.nc.sz",
+      "steamId": "3517421307",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3517421307",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Szarekhan RUS",
+        "packageId": "mimwh40k.ru.szarekhan",
+        "steamId": "3795153150",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795153150",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k The Hivecult",
+      "packageId": "emitbreaker.mim.wh40k.gc.hc",
+      "steamId": "3519955440",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3519955440",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k The Hivecult RUS",
+        "packageId": "mimwh40k.ru.hivecult",
+        "steamId": "3795153399",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795153399",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Thousand Sons",
+      "packageId": "emitbreaker.mim.wh40k.csm.ts",
+      "steamId": "3528202480",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3528202480",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Thousand Sons RUS",
+        "packageId": "mimwh40k.ru.thousandsons",
+        "steamId": "3795153714",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795153714",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k Ultramarines",
+      "packageId": "emitbreaker.mim.wh40k.aa.um",
+      "steamId": "3590997760",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3590997760",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k Ultramarines RUS",
+        "packageId": "mimwh40k.ru.ultramarines",
+        "steamId": "3795153942",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795153942",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k White Scars",
+      "packageId": "emitbreaker.mim.wh40k.aa.ws",
+      "steamId": "3521179188",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3521179188",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k White Scars RUS",
+        "packageId": "mimwh40k.ru.whitescars",
+        "steamId": "3795154139",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795154139",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "MIM Warhammer 40k World Eaters",
+      "packageId": "emitbreaker.MIM.WH40k.CSM.WE",
+      "steamId": "3535353700",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3535353700",
+      "authors": "emitbreaker",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MIM Warhammer 40k World Eaters RUS",
+        "packageId": "mimwh40k.ru.worldeaters",
+        "steamId": "3795154371",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795154371",
+        "authors": "neuromanser",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Mimic Slime - Deliria",
       "packageId": "lf.mod.mimicslime",
       "steamId": "3636189401",
@@ -20462,6 +24088,26 @@
       ]
     },
     {
+      "name": "Mindjack: Unique Weapons Enhanced",
+      "packageId": "TWM.MJUWE",
+      "steamId": "3736921791",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3736921791",
+      "authors": "toomanywyrms",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Mindjack: Unique Weapons Enhanced [RU]",
+        "packageId": "pelmen.MJUWERU",
+        "steamId": "3783796484",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3783796484",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Mines 2.0",
       "packageId": "cain.mineshaft",
       "steamId": "2503894706",
@@ -20485,6 +24131,38 @@
           "1.3",
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Mines 2.0 RUS",
+          "packageId": "neuromanser.mines2.rus",
+          "steamId": "3796009153",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796009153",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mineuchi(Mercy Strike)",
+      "packageId": "azuremine.mineuchi.mod",
+      "steamId": "3719111173",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3719111173",
+      "authors": "AzureMine",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Mineuchi(Mercy Strike) [RU]",
+        "packageId": "pelmen.mineuchiRU",
+        "steamId": "3783497133",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3783497133",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -21002,6 +24680,26 @@
       }
     },
     {
+      "name": "Modern Psycasts UI",
+      "packageId": "astryl.ModernPsycastsUI",
+      "steamId": "3745137736",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3745137736",
+      "authors": "astryl",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Modern Psycasts UI rus",
+        "packageId": "StrangRoll.astryl.ModernPsycastsUI",
+        "steamId": "3778402536",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778402536",
+        "authors": "StrangRoll",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Modern Quest Menu",
       "steamId": "3742906203",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3742906203",
@@ -21332,6 +25030,32 @@
       }
     },
     {
+      "name": "More Crashed Ship Parts",
+      "packageId": "AtamanDolinskaja.MoreCrashedShipParts",
+      "steamId": "1638467041",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1638467041",
+      "authors": "[bhtp]Ataman",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "More Foxes",
       "steamId": "2633670435",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2633670435",
@@ -21372,6 +25096,27 @@
         "steamId": "3752632115",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3752632115",
         "authors": "Sinoptick",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "More Mechanitor Mechs 2.0",
+      "packageId": "nalzurin.moremechanitormechs20",
+      "steamId": "3296057117",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3296057117",
+      "authors": "Nalzurin, UltraEmailMan",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "More Mechanitor Mechs 2.0 Russian",
+        "packageId": "UnFunny.MoreMechanitorMechs2",
+        "steamId": "3782115193",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782115193",
+        "authors": "UnFunny",
         "gameVersions": [
           "1.6"
         ]
@@ -22032,6 +25777,38 @@
       }
     },
     {
+      "name": "MUGB Goblin",
+      "packageId": "mustard1557.mugb.goblin",
+      "steamId": "3768425355",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3768425355",
+      "authors": "mustard1557",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "MUGB Goblin. Русский перевод RUS",
+        "packageId": "Apofiy.mugb.goblin.RussianTranslation",
+        "steamId": "3777984839",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777984839",
+        "authors": "Apofiy",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "MUGB Goblin — український переклад / русский перевод",
+          "packageId": "vasswl.mugb.goblin.ua.ru.easternukraine.translation",
+          "steamId": "3794379435",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794379435",
+          "authors": "VASSWL",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
       "name": "MuGirlRace",
       "packageId": "har.mugirlrace",
       "steamId": "3578882219",
@@ -22276,7 +26053,19 @@
         "gameVersions": [
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Mythic Ages: Megafauna Bestiary — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.3537788184",
+          "steamId": "3803697838",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803697838",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Nano Repair Tech",
@@ -22574,6 +26363,67 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Nice Bill Tab",
+      "packageId": "andromeda.nicebilltab",
+      "steamId": "3520130671",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671",
+      "authors": "Andromeda",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Nice Bill Tab — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3520130671",
+        "steamId": "3803465507",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803465507",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Nice Inventory Tab",
+      "packageId": "andromeda.niceinventorytab",
+      "steamId": "3609897594",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594",
+      "authors": "Andromeda",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Nice Inventory Tab — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3609897594",
+        "steamId": "3803878917",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803878917",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Nice Research Tab",
+      "packageId": "Andromeda.NiceResearchTab",
+      "steamId": "3773496046",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3773496046",
+      "authors": "Andromeda",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Nice Research Tab — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3773496046",
+        "steamId": "3803878927",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803878927",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
     },
     {
       "name": "Niilo's QoL",
@@ -22986,6 +26836,29 @@
       }
     },
     {
+      "name": "Optimization: Leathers - C# Edition",
+      "packageId": "scorpio.optimizationleathers",
+      "steamId": "2591816333",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2591816333",
+      "authors": "Scorpio",
+      "gameVersions": [
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Optimization: Meats - C# Edition",
       "packageId": "seohyeon.optimizationmeats",
       "steamId": "2542931556",
@@ -23097,6 +26970,26 @@
         "steamId": "3536003251",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3536003251",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Order Of the Dragon - Medieval Dragon and Bird Race",
+      "packageId": "Tourswen.OrdinulDragonului",
+      "steamId": "3790855747",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790855747",
+      "authors": "Tourswen",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Order Of the Dragon - Medieval Dragon and Bird Race Russian translation",
+        "packageId": "LeemonSun.OrderOfTheDragon.RussianTranslation",
+        "steamId": "3794907658",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794907658",
+        "authors": "LeemonSun",
         "gameVersions": [
           "1.6"
         ]
@@ -23674,6 +27567,27 @@
       }
     },
     {
+      "name": "Panzer Uniforms",
+      "packageId": "GC.PzUniform",
+      "steamId": "3767722121",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3767722121",
+      "authors": "LUNARTIKA",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Pathfinding Avoidance",
       "packageId": "llunak.pathfindingavoidance",
       "steamId": "3530140490",
@@ -23748,6 +27662,32 @@
       }
     },
     {
+      "name": "Penoxycyline Plus",
+      "packageId": "SC.Penoxycyline.Plus",
+      "steamId": "2520773397",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2520773397",
+      "authors": "Si-Cafe",
+      "gameVersions": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Penoxycyline Plus-[RUS]",
+        "packageId": "Valkyre.PenoxycylinePlusZh",
+        "steamId": "3779586023",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779586023",
+        "authors": "Valkyre",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Performance - Slower Pawn Tick Rate",
       "packageId": "arkymn.slowerpawntickrate",
       "steamId": "3524116050",
@@ -23770,6 +27710,26 @@
           "1.7",
           "1.8",
           "1.9"
+        ]
+      }
+    },
+    {
+      "name": "Performance Esmolas",
+      "packageId": "Arkymn.PerformanceEsmolas",
+      "steamId": "3676343434",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3676343434",
+      "authors": "Arkymn",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Performance Esmolas — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3676343434",
+        "steamId": "3803878938",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803878938",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -24095,6 +28055,26 @@
           "1.3",
           "1.4",
           "1.5"
+        ]
+      }
+    },
+    {
+      "name": "Pillage & Plunder",
+      "packageId": "lordfelix.pillageandplunder",
+      "steamId": "3765602509",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3765602509",
+      "authors": "lordfelix",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Pillage & Plunder Russian Language",
+        "packageId": "lordfelix.RUSpillageandplunder",
+        "steamId": "3775654680",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3775654680",
+        "authors": "yellows",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -24640,6 +28620,26 @@
       ]
     },
     {
+      "name": "Power: Re-Examined",
+      "packageId": "smxrez.powerreexamined",
+      "steamId": "3590186274",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3590186274",
+      "authors": "Smxrez",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "pphhyy's Tox Weapons",
       "steamId": "2891573871",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2891573871",
@@ -24746,6 +28746,28 @@
         "steamId": "3534511992",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3534511992",
         "authors": "Vinogret",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Prim's Hair",
+      "packageId": "Loopus.PrimHairs",
+      "steamId": "3416781129",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3416781129",
+      "authors": "Lupus",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
         "gameVersions": [
           "1.6"
         ]
@@ -24991,6 +29013,46 @@
           "1.3",
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Processing Array",
+      "packageId": "ceramic.processingarray",
+      "steamId": "3776712916",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776712916",
+      "authors": "Ceramic",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Processing Array — RU / UA / PL",
+        "packageId": "pasha.processingarray.russian",
+        "steamId": "3800034165",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3800034165",
+        "authors": "morpheus",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Prodrake And Plumean Race",
+      "packageId": "DiZhuan.ProdrakeRace",
+      "steamId": "3790855226",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790855226",
+      "authors": "DiZhuan",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Prodrake And Plumean Race Russian translation",
+        "packageId": "LeemonSun.ProdrakeRace.RussianTranslation",
+        "steamId": "3794907931",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794907931",
+        "authors": "LeemonSun",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -25516,6 +29578,32 @@
       ]
     },
     {
+      "name": "QualityBuilder Unofficial 1.6",
+      "packageId": "hatti.qualitybuilder",
+      "steamId": "3512466087",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3512466087",
+      "authors": "Hatti",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "QualityBuilder Unofficial 1.6 — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3512466087",
+        "steamId": "3803300243",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803300243",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Quasimorph - Main",
       "steamId": "3223161787",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3223161787",
@@ -25851,6 +29939,27 @@
       }
     },
     {
+      "name": "Random Xenotype",
+      "packageId": "kahirDragoon.randomxenotype",
+      "steamId": "3238245807",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3238245807",
+      "authors": "KahirDragoon",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "RandomPlus",
       "packageId": "mastertea.randomplus",
       "steamId": "1434137894",
@@ -25915,6 +30024,30 @@
           "1.1",
           "1.2",
           "1.3",
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Rapid Aging Genes",
+      "packageId": "AlleMazza.RapidAgingGenes",
+      "steamId": "2962614585",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2962614585",
+      "authors": "AlleMazza",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Rapid Aging Genes - Русский перевод",
+        "packageId": "ppopa.rapidaginggenes.russian",
+        "steamId": "3785779870",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3785779870",
+        "authors": "ppopa (перевод), AlleMazza (оригинальный мод)",
+        "gameVersions": [
           "1.4",
           "1.5",
           "1.6"
@@ -26072,6 +30205,28 @@
       }
     },
     {
+      "name": "Ratkin Xenotype",
+      "packageId": "SG.Ratkin",
+      "steamId": "3368691176",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3368691176",
+      "authors": "Seanggag",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Ratkin Xenotype — Русская локализация",
+        "packageId": "wildtoxic.ratkinxenotype.russian",
+        "steamId": "3778730916",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778730916",
+        "authors": "WildToxic",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "RatkinKnightWeaponPacks",
       "packageId": "ratkinknightweapon.rkwpacks",
       "steamId": "3593975867",
@@ -26161,6 +30316,30 @@
         "gameVersions": [
           "1.5",
           "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Realistic Orbital Trade",
+      "packageId": "ilyvion.RealisticOrbitalTrade",
+      "steamId": "3236257897",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3236257897",
+      "authors": "ilyvion",
+      "gameVersions": [
+        "1.6",
+        "1.5",
+        "1.4"
+      ],
+      "translation": {
+        "name": "Realistic Orbital Trade rus",
+        "packageId": "condotier.ilyvion.RealisticOrbitalTrade",
+        "steamId": "3791040446",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791040446",
+        "authors": "condotier",
+        "gameVersions": [
+          "1.6",
+          "1.5",
+          "1.4"
         ]
       }
     },
@@ -26908,6 +31087,28 @@
       }
     },
     {
+      "name": "Resurrect Enemy Mechanoids",
+      "packageId": "nikidigi.resurrectenemymechanoids",
+      "steamId": "2882468335",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2882468335",
+      "authors": "NIKIDIGI",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Rim of Madness - Arachnophobia (Continued)",
       "steamId": "2242359252",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2242359252",
@@ -27336,6 +31537,46 @@
       }
     },
     {
+      "name": "RimContractors",
+      "packageId": "lordfelix.RimContractors",
+      "steamId": "3797500815",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797500815",
+      "authors": "lordfelix",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "RimContractors Russian Localisation",
+        "packageId": "rimcontractors.russianlocalisation",
+        "steamId": "3808579520",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808579520",
+        "authors": "PROALLEX",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "RimCourt",
+      "packageId": "forti.rimcourt",
+      "steamId": "3790057068",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790057068",
+      "authors": "BenFD",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "RimCourt - Russian translation",
+        "packageId": "leemonsun.rimcourt.russian",
+        "steamId": "3807132523",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807132523",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "RimDark 40k - Black Templars",
       "packageId": "phonicmas.rimdark.blacktemplars",
       "steamId": "3531782385",
@@ -27701,6 +31942,38 @@
       }
     },
     {
+      "name": "Rimesis",
+      "packageId": "Font.Rimesis",
+      "steamId": "3767949538",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3767949538",
+      "authors": "Font",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Rimesis [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.Font.Rimesis",
+        "steamId": "3791192543",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791192543",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Rimesis — Русский перевод",
+          "packageId": "rimesis.russian.translation",
+          "steamId": "3780313608",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780313608",
+          "authors": "Русская локализация",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
       "name": "RimFactory Neceros Patch (Continued)",
       "packageId": "mlie.rimfactorynecerospatch",
       "steamId": "2862241497",
@@ -27819,6 +32092,26 @@
           "1.3",
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "RimFeast",
+      "packageId": "forti.rimfeast",
+      "steamId": "3771681153",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3771681153",
+      "authors": "BenFD",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "RimFeast [RU]",
+        "packageId": "zero.forti.rimfeast",
+        "steamId": "3787315238",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787315238",
+        "authors": "zero",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -28125,6 +32418,16 @@
       },
       "alternatives": [
         {
+          "name": "RimHUD — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.1508850027",
+          "steamId": "3807814388",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807814388",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
+        {
           "name": "RimHUD zh th jp pl pr ru",
           "packageId": "RimHUD.ru.zh",
           "steamId": "2645815945",
@@ -28140,6 +32443,25 @@
           ]
         }
       ]
+    },
+    {
+      "name": "RimJoust",
+      "packageId": "forti.rimjoust",
+      "steamId": "3743710674",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3743710674",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "RimJoust [RU]",
+        "packageId": "zero.forti.rimjoust",
+        "steamId": "3787308902",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787308902",
+        "authors": "zero",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
     },
     {
       "name": "RimKnights - Core",
@@ -28217,6 +32539,38 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3660057152",
         "authors": "Dmitry6",
         "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "RimQuest (Continued)",
+      "packageId": "mlie.rimquest",
+      "steamId": "2263331727",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2263331727",
+      "authors": "Jecrell",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "RimQuest (Continued) — Russian Translation",
+        "packageId": "LeemonSun.RimQuest.Russian",
+        "steamId": "3786741332",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786741332",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.0",
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "1.5",
           "1.6"
         ]
       }
@@ -28328,6 +32682,32 @@
         "name": "RimRelations - Русификатор",
         "steamId": "3741600820",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3741600820",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "RimSaves",
+      "packageId": "arandomkiwi.rimsaves",
+      "steamId": "1713367505",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1713367505",
+      "authors": "aRandomKiwi",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "RimSaves — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.1713367505",
+        "steamId": "3803300028",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803300028",
+        "authors": "chupakobra6 | Star Sky Mods",
         "gameVersions": [
           "1.6"
         ]
@@ -28533,6 +32913,48 @@
           "1.3",
           "1.4",
           "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Rimsential - Spaceports (Continued)",
+      "packageId": "zal.spaceports",
+      "steamId": "3225120958",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3225120958",
+      "authors": "Zaljerem",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Ru Spaceports (Continued)",
+        "packageId": "klips.ru.spaceports",
+        "steamId": "3790622069",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790622069",
+        "authors": "Klips",
+        "gameVersions": [
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "RimSiege",
+      "packageId": "forti.rimsiege",
+      "steamId": "3760658038",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3760658038",
+      "authors": "BenFD",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "RimSiege [RU]",
+        "packageId": "zero.forti.rimsiege",
+        "steamId": "3787297861",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787297861",
+        "authors": "zero",
+        "gameVersions": [
           "1.6"
         ]
       }
@@ -29506,6 +33928,50 @@
       ]
     },
     {
+      "name": "RX97 Medieval Vehicle: Cammel",
+      "packageId": "rx97.medieval.cart.cammel",
+      "steamId": "3040815967",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3040815967",
+      "authors": "RangelX97",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "RX97 Medieval Vehicle: Cammel [RU]",
+        "packageId": "zero.RX97.Medieval.Cart.Cammel",
+        "steamId": "3794466543",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3794466543",
+        "authors": "zero",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "R⁴: Rimworld Reduce, Reuse, and Recycle",
+      "packageId": "CheaterEater.RRRR",
+      "steamId": "3695601023",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3695601023",
+      "authors": "CheaterEater",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "R⁴: Rimworld Reduce, Reuse, and Recycle [Rus]",
+        "packageId": "SadZergling.RRRR.rus",
+        "steamId": "3781180746",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781180746",
+        "authors": "SadZergling",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "S.T.A.L.R.I.M",
       "steamId": "2932924205",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2932924205",
@@ -29624,6 +34090,44 @@
           "1.4"
         ]
       }
+    },
+    {
+      "name": "Save Our Ship 2",
+      "packageId": "kentington.saveourship2",
+      "steamId": "1909914131",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131",
+      "authors": "Kentington, Thain, SonicTHI",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Save Our Ship 2 Russian Translation",
+        "packageId": "LeemonSun.SaveOurShip2.Russian",
+        "steamId": "3786734987",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786734987",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Save Our Ship 2 — дополнение к русификатору",
+          "packageId": "niknik.ru.sos2.translation.fixes",
+          "steamId": "3795270630",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795270630",
+          "authors": "NikNik",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Scattered Flames",
@@ -29768,6 +34272,26 @@
       }
     },
     {
+      "name": "Seamless Doors",
+      "packageId": "bellodhr.SeamlessDoors",
+      "steamId": "3694533072",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3694533072",
+      "authors": "BelloDHR",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Seamless Doors — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3694533072",
+        "steamId": "3804220761",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804220761",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Seamless Embrasures",
       "packageId": "neronix17.embrasures",
       "steamId": "2290689449",
@@ -29901,6 +34425,27 @@
       }
     },
     {
+      "name": "Security: Re-Examined",
+      "packageId": "Smxrez.securityreexamined",
+      "steamId": "3453919173",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3453919173",
+      "authors": "Smxrez",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "SeedsPlease: Lite Adjusted",
       "steamId": "3446879170",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3446879170",
@@ -30028,6 +34573,26 @@
         "steamId": "3779092997",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779092997",
         "authors": "Nanamy",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Seraphim Xenotype Legacy(Continued)",
+      "packageId": "Sovereign.SeraphimReborn",
+      "steamId": "3773065414",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3773065414",
+      "authors": "Sovereign,Visandar",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Seraphim Xenotype Reborn (Continued) Russian",
+        "packageId": "UnFunny.SeraphimXenotypeRebornContinued",
+        "steamId": "3791404818",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791404818",
+        "authors": "UnFunny",
         "gameVersions": [
           "1.6"
         ]
@@ -30451,6 +35016,74 @@
       }
     },
     {
+      "name": "Simple Monument Quest",
+      "packageId": "ZuoYao.SimpleMonumentQuest",
+      "steamId": "3796540886",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796540886",
+      "authors": "ZuoYao",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Simple Monument Quest [RUS] [РУС]",
+        "packageId": "Micharduio.ZuoYao.SimpleMonumentQuest",
+        "steamId": "3802949743",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802949743",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Simple Nekomimi Xenotype",
+      "packageId": "amegakull.SimpleNekomimiXenotype",
+      "steamId": "2887449541",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2887449541",
+      "authors": "あめがくる",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Simple Nekomimi Xenotype [RU]",
+        "packageId": "pelmen.SimpleNekomimiXenotypeRU",
+        "steamId": "3781123013",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781123013",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Simple Restraint Belt",
+      "packageId": "amegakull.SimpleRestraintBelt",
+      "steamId": "3475852122",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3475852122",
+      "authors": "あめがくる",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Simple Restraint Belt [RU]",
+        "packageId": "pelmen.SimpleRestraintBeltRU",
+        "steamId": "3781102711",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781102711",
+        "authors": "pelmen_s_avgana",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Simple sidearms",
       "packageId": "petetimessix.simplesidearms",
       "steamId": "927155256",
@@ -30655,6 +35288,26 @@
       }
     },
     {
+      "name": "SimpleBabyCarry",
+      "packageId": "b4ttl3m3ds.simplebabycarry",
+      "steamId": "3692756679",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3692756679",
+      "authors": "B4ttl3m3d (Dev), Pumpkinlass (Art)",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "SimpleBabyCarry — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3692756679",
+        "steamId": "3804220755",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3804220755",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "SimpleCameraSetting",
       "packageId": "ray1203.simplecamerasetting",
       "steamId": "3232415388",
@@ -30679,7 +35332,19 @@
           "1.8",
           "1.9"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "SimpleCameraSetting — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.3232415388",
+          "steamId": "3803300163",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803300163",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "SimplePortal",
@@ -30958,6 +35623,28 @@
         "gameVersions": [
           "1.3",
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "Sleeping Buddies",
+      "packageId": "astryl.SleepingBuddies",
+      "steamId": "3774741768",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774741768",
+      "authors": "astryl",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Sleeping Buddies-[RUS]",
+        "packageId": "Valkyre.zh.astryl.SleepingBuddies",
+        "steamId": "3779586345",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779586345",
+        "authors": "Valkyre",
+        "gameVersions": [
+          "1.6",
+          "1.7",
+          "1.8"
         ]
       }
     },
@@ -31525,6 +36212,26 @@
       }
     },
     {
+      "name": "Space Turbulence",
+      "packageId": "HaiLuan.SpaceTurbulence",
+      "steamId": "3540964009",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3540964009",
+      "authors": "HaiLuan,昏暗",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Space Turbulence Russian Language",
+        "packageId": "HaiLuan.RusSpaceTurbulence",
+        "steamId": "3776218808",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776218808",
+        "authors": "yellows",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Space Worms (Continued)",
       "steamId": "2105322804",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2105322804",
@@ -31703,6 +36410,28 @@
       }
     },
     {
+      "name": "Spite the Sky: Fer'Liebor Xenotype",
+      "packageId": "sinner.xenotype.bun",
+      "steamId": "3646000311",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3646000311",
+      "authors": "SinnerPen",
+      "gameVersions": [
+        "1.6",
+        "1.5"
+      ],
+      "translation": {
+        "name": "Spite the Sky: Fer'Liebor Xenotype [RUS] [РУС]",
+        "packageId": "Micharduio.sinner.xenotype.bun",
+        "steamId": "3778165388",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778165388",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6",
+          "1.5"
+        ]
+      }
+    },
+    {
       "name": "Star Wars KotOR Droids",
       "packageId": "guy762.kotordroids",
       "steamId": "3047371944",
@@ -31743,6 +36472,30 @@
         "gameVersions": [
           "1.3",
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "Steve's Doors",
+      "packageId": "scurvyez.stevesdoors",
+      "steamId": "3141057381",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3141057381",
+      "authors": "Scurvyez",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Steve's Doors [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.Scurvyez.StevesDoors",
+        "steamId": "3790657202",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790657202",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
         ]
       }
     },
@@ -31957,6 +36710,26 @@
       }
     },
     {
+      "name": "Suffering Expanded",
+      "packageId": "hayneken.sufferingexpanded",
+      "steamId": "3793056584",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3793056584",
+      "authors": "Hayneken",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Suffering Expanded: Русский перевод",
+        "packageId": "russiantranslation.sufferingexpanded",
+        "steamId": "3805517509",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805517509",
+        "authors": "Russian Translation",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Supply Box",
       "packageId": "trigger.supplybox",
       "steamId": "3595129621",
@@ -32124,6 +36897,28 @@
         "authors": "Nevelian",
         "gameVersions": [
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "Synergistic Traits",
+      "packageId": "rsev.synergistictraits",
+      "steamId": "2102438871",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2102438871",
+      "authors": "RSev",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Synergistic Traits — Русская локализация",
+        "packageId": "wildtoxic.synergistictraits.russian",
+        "steamId": "3778756223",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778756223",
+        "authors": "WildToxic",
+        "gameVersions": [
+          "1.5",
+          "1.6"
         ]
       }
     },
@@ -32643,6 +37438,46 @@
       }
     },
     {
+      "name": "The Dead Man's Switch - Armored Trooper Votoms 失能机关：装甲骑兵",
+      "packageId": "happyzz.ArmoredDragoons.Scopedog",
+      "steamId": "3785586620",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3785586620",
+      "authors": "愉悦zz",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "The Dead Man's Switch - Armored Trooper Votoms (Russian Language)",
+        "packageId": "LeemonSun.DMSArmoredTrooperVotoms.Russian",
+        "steamId": "3787306974",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787306974",
+        "authors": "LeemonSun",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "The Dead Man's Switch - Dragoon of Liberation",
+      "packageId": "slomow.TDMSDOL",
+      "steamId": "3724603823",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3724603823",
+      "authors": "Slomow",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "The Dead Man's Switch - Dragoon of Liberation rus",
+        "packageId": "slomow.TDMSDOL.senselessfearful.rus",
+        "steamId": "3783175570",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3783175570",
+        "authors": "senseless fearful",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "The Dead Man's Switch - Expedition",
       "steamId": "3689879335",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3689879335",
@@ -33091,7 +37926,19 @@
         "gameVersions": [
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Some Russian",
+          "packageId": "UnFunny.SomeRussian",
+          "steamId": "3780298344",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+          "authors": "UnFunny",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "This Is Mine (Continued)",
@@ -34049,6 +38896,28 @@
       ]
     },
     {
+      "name": "Ultimate Storyteller [1.4-1.6]",
+      "packageId": "gold.ultimatestoryteller",
+      "steamId": "2887952810",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2887952810",
+      "authors": "GoldenLumia, Beast(Original)",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "UN-Colony (Continued)",
       "steamId": "3501284735",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3501284735",
@@ -34469,6 +39338,27 @@
       ]
     },
     {
+      "name": "Useful Marks",
+      "packageId": "andromeda.usefulmarks",
+      "steamId": "3506573327",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327",
+      "authors": "Andromeda",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Useful Marks — русский перевод [Star Sky Mods]",
+        "packageId": "starsky.rimworld.ru.3506573327",
+        "steamId": "3803465503",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803465503",
+        "authors": "chupakobra6 | Star Sky Mods",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "Useful Terror",
       "packageId": "fuu.usefulterror",
       "steamId": "2636462610",
@@ -34593,6 +39483,26 @@
       }
     },
     {
+      "name": "Ushankas Necroa Archovirus",
+      "packageId": "ushanka.necroaarchovirus",
+      "steamId": "3531035748",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531035748",
+      "authors": "Ushanka",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Necroa Archovirus Russian Language",
+        "packageId": "Ushanka.RusNecroaArchovirus",
+        "steamId": "3776294204",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776294204",
+        "authors": "yellows",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "UY's Armor",
       "steamId": "3645691816",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3645691816",
@@ -34626,6 +39536,28 @@
         "steamId": "3531655536",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3531655536",
         "authors": "Gera_Riviev",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Valkyrie Mech (Continued)",
+      "packageId": "zal.valkyriemech",
+      "steamId": "3171145240",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3171145240",
+      "authors": "Zaljerem",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
         "gameVersions": [
           "1.6"
         ]
@@ -34818,6 +39750,18 @@
       },
       "alternatives": [
         {
+          "name": "Vanilla Apparel Expanded [RU]",
+          "packageId": "rimtranslate.VanillaExpanded.VAPPE",
+          "steamId": "3807767419",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807767419",
+          "authors": "RimTranslateBot",
+          "gameVersions": [
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
           "name": "Rus Vanilla Apparel and Armor Expanded",
           "packageId": "Am.Rus.VAPARE",
           "steamId": "2425550537",
@@ -34854,6 +39798,18 @@
         ]
       },
       "alternatives": [
+        {
+          "name": "Vanilla Apparel Expanded — Accessories [RU]",
+          "packageId": "rimtranslate.VanillaExpanded.VAEAccessories",
+          "steamId": "3807125913",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807125913",
+          "authors": "RimTranslateBot",
+          "gameVersions": [
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        },
         {
           "name": "Vanilla Apparel Expanded Russian Language Pack",
           "steamId": "2133165949",
@@ -35339,6 +40295,22 @@
       },
       "alternatives": [
         {
+          "name": "Vanilla Expanded Framework [RU]",
+          "packageId": "rimtranslate.OskarPotocki.VanillaFactionsExpanded.Core",
+          "steamId": "3807122175",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807122175",
+          "authors": "RimTranslateBot",
+          "gameVersions": [
+            "1.0",
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
           "name": "Rus Vanilla Expanded Framework",
           "packageId": "Am.Rus.VEFCore",
           "steamId": "2425546734",
@@ -35349,6 +40321,16 @@
             "1.3",
             "1.4",
             "1.5"
+          ]
+        },
+        {
+          "name": "Vanilla Expanded Framework — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.2023507013",
+          "steamId": "3807830484",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807830484",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
           ]
         }
       ]
@@ -35761,6 +40743,16 @@
             "1.4",
             "1.5"
           ]
+        },
+        {
+          "name": "Vanilla Furniture Expanded — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.1718190143",
+          "steamId": "3807814430",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807814430",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
         }
       ]
     },
@@ -36054,6 +41046,16 @@
             "1.3",
             "1.4"
           ]
+        },
+        {
+          "name": "Vanilla Furniture Expanded - Security — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.1845154007",
+          "steamId": "3807814514",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807814514",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
         }
       ]
     },
@@ -36218,6 +41220,38 @@
       ]
     },
     {
+      "name": "Vanilla Gravship Expanded - Chapter 2",
+      "packageId": "vanillaexpanded.gravship2",
+      "steamId": "3799737423",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423",
+      "authors": "Oskar Potocki, Sarg Bjornson, Sokyran, Taranchuk",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Vanilla Gravship Expanded - Chapter 2 Russian",
+        "packageId": "xenomorphchyma.vanillaexpanded.gravship2",
+        "steamId": "3805477483",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805477483",
+        "authors": "Xenomorphchyma",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "Vanilla Gravship Expanded - Chapter 2 [Русификатор by sup_stark]",
+          "packageId": "sup.stark.russian.vanillaexpanded.gravship2",
+          "steamId": "3800571391",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3800571391",
+          "authors": "sup_stark",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Vanilla Hair Expanded",
       "packageId": "vanillaexpanded.vhe",
       "steamId": "1888705256",
@@ -36244,6 +41278,16 @@
         ]
       },
       "alternatives": [
+        {
+          "name": "Vanilla Hair Expanded RUS",
+          "packageId": "neuromanser.vanillahairexpanded.rus",
+          "steamId": "3796008958",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3796008958",
+          "authors": "neuromanser",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
         {
           "name": "Rus Vanilla Hair Expanded",
           "packageId": "am.rus.vhe",
@@ -36629,6 +41673,16 @@
         ]
       },
       "alternatives": [
+        {
+          "name": "Vanilla Outposts Expanded - Russian Translation",
+          "packageId": "LeemonSun.VanillaOutpostsExpanded.Russian",
+          "steamId": "3787288484",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3787288484",
+          "authors": "LeemonSun",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
         {
           "name": "Vanilla Outposts Expanded  [RUS] [РУС]",
           "packageId": "vanillaexpanded.outposts.ru",
@@ -37547,7 +42601,21 @@
           "1.5",
           "1.6"
         ]
-      }
+      },
+      "alternatives": [
+        {
+          "name": "Winston Waves Russian Translation",
+          "packageId": "LeemonSun.WinstonWaves.Russian",
+          "steamId": "3786223679",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786223679",
+          "authors": "LeemonSun",
+          "gameVersions": [
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        }
+      ]
     },
     {
       "name": "Vanilla Temperature Expanded",
@@ -37779,6 +42847,28 @@
         "authors": "Mewn Goddess, Grim Cheese, Amortem",
         "gameVersions": [
           "1.4",
+          "1.5",
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Vanilla Vehicles Expanded - Upgrades",
+      "packageId": "oskarpotocki.vanillavehiclesexpandedupgrades",
+      "steamId": "3302208420",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3302208420",
+      "authors": "Oskar Potocki, Smash Phil",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Vanilla Vehicles Expanded - Upgrades — RU / UA / PL",
+        "packageId": "morpheus.vveupgrades.translations",
+        "steamId": "3801072568",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3801072568",
+        "authors": "morpheus",
+        "gameVersions": [
           "1.5",
           "1.6"
         ]
@@ -38151,6 +43241,29 @@
       }
     },
     {
+      "name": "VFE Spacer AddOn",
+      "packageId": "CiXwOw.VFESpacerAddOn",
+      "steamId": "2816486181",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2816486181",
+      "authors": "CiXwOw",
+      "gameVersions": [
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "VGP Garden Fabrics",
       "packageId": "dismarzero.vgp.vgpgardenfabrics",
       "steamId": "2007062162",
@@ -38335,6 +43448,16 @@
         ]
       },
       "alternatives": [
+        {
+          "name": "Visible Raid Points — русский перевод [Star Sky Mods]",
+          "packageId": "starsky.rimworld.ru.2562730174",
+          "steamId": "3803300103",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803300103",
+          "authors": "chupakobra6 | Star Sky Mods",
+          "gameVersions": [
+            "1.6"
+          ]
+        },
         {
           "name": "QOL rus",
           "packageId": "kamikadza13QOL.All",
@@ -38608,6 +43731,26 @@
       }
     },
     {
+      "name": "VQE Ancients Craftable",
+      "packageId": "Scorpio.VQEAncientsCraftable",
+      "steamId": "3674061051",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3674061051",
+      "authors": "Scorpio, LynTheCookie",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Some Russian",
+        "packageId": "UnFunny.SomeRussian",
+        "steamId": "3780298344",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780298344",
+        "authors": "UnFunny",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "VQE Generator - Pipe Network Compat",
       "packageId": "bigbarza.vqegenerator.pipecompat",
       "steamId": "3556398957",
@@ -38631,6 +43774,30 @@
           "1.7",
           "1.8",
           "1.9"
+        ]
+      }
+    },
+    {
+      "name": "VRE Android Factions",
+      "packageId": "rince.vreafaction.coolmodru",
+      "steamId": "3164818545",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3164818545",
+      "authors": "Rince",
+      "gameVersions": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "VRE Android Factions [Русификатор by sup_stark]",
+        "packageId": "sup.stark.russian.rince.VREAfaction.coolmodru",
+        "steamId": "3797928822",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3797928822",
+        "authors": "sup_stark",
+        "gameVersions": [
+          "1.4",
+          "1.5",
+          "1.6"
         ]
       }
     },
@@ -39576,6 +44743,38 @@
       ]
     },
     {
+      "name": "WorkRoles - Easy Priority Management",
+      "packageId": "mnmr.workroles",
+      "steamId": "3760146134",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3760146134",
+      "authors": "Morten Mertner",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "WorkRoles rus",
+        "packageId": "StrangRoll.mnmr.workroles",
+        "steamId": "3779044673",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779044673",
+        "authors": "StrangRoll",
+        "gameVersions": [
+          "1.6"
+        ]
+      },
+      "alternatives": [
+        {
+          "name": "WorkRoles: Русский перевод",
+          "packageId": "russiantranslation.workroles",
+          "steamId": "3808327450",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3808327450",
+          "authors": "Russian Translation",
+          "gameVersions": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
       "name": "World Domination 2.0",
       "steamId": "3680501610",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3680501610",
@@ -39820,6 +45019,26 @@
           "1.2",
           "1.3",
           "1.4"
+        ]
+      }
+    },
+    {
+      "name": "Xenotype Summary",
+      "packageId": "Zhuma.XenotypeSummary",
+      "steamId": "3710012135",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3710012135",
+      "authors": "Waggish Pluto",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Xenotype Summary [RUS] [РУС]",
+        "packageId": "Micharduio.Zhuma.XenotypeSummary",
+        "steamId": "3784947807",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784947807",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
@@ -40281,6 +45500,47 @@
       }
     },
     {
+      "name": "不要支援我Dont Help Me[JL1.6]",
+      "packageId": "jl.donthelpme",
+      "steamId": "3613407842",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3613407842",
+      "authors": "静流的笨蛋喵",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Don't Help Me rus",
+        "packageId": "condotier.JL.DontHelpMe",
+        "steamId": "3790314056",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790314056",
+        "authors": "condotier",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
+      "name": "兽耳助手（Mimikko）",
+      "packageId": "SM.Mimikko",
+      "steamId": "2682319213",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2682319213",
+      "authors": "SiMeng",
+      "gameVersions": [
+        "1.5",
+        "1.6"
+      ],
+      "translation": {
+        "name": "[RU] Mimikko - Russian Translation",
+        "packageId": "stels1200.russian.translation",
+        "steamId": "3788791503",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3788791503",
+        "authors": "stels1200",
+        "gameVersions": [
+          "1.6"
+        ]
+      }
+    },
+    {
       "name": "勇者艾娜",
       "steamId": "3755316605",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3755316605",
@@ -40518,6 +45778,26 @@
         "gameVersions": [
           "1.6",
           "1.5"
+        ]
+      }
+    },
+    {
+      "name": "艾哲红石",
+      "packageId": "EchouZHANCHE.RedStoneOfAja",
+      "steamId": "3780173527",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3780173527",
+      "authors": "Tourswen",
+      "gameVersions": [
+        "1.6"
+      ],
+      "translation": {
+        "name": "Red Stone Of Aja [RUS] [РУС]",
+        "packageId": "Micharduio.EchouZHANCHE.RedStoneOfAja",
+        "steamId": "3789866209",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789866209",
+        "authors": "Micharduio",
+        "gameVersions": [
+          "1.6"
         ]
       }
     },
