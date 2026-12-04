@@ -1,5 +1,5 @@
 {
-  "version": 1796406211,
+  "version": 1796407418,
   "updatedAt": "2026-12-04",
   "language": "Russian",
   "aliases": [
@@ -8914,6 +8914,33 @@
       }
     },
     {
+      "name": "Block Unwanted Minutiae (Continued)",
+      "packageId": "mlie.blockunwantedminutiae",
+      "steamId": "3278213153",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3278213153",
+      "authors": "mr_chimick, Mlie",
+      "gameVersions": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7"
+      ],
+      "translation": {
+        "name": "[RUS] Block Unwanted Minutiae (Continued)",
+        "packageId": "local.ru.standalone.bum",
+        "steamId": "3828649299",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3828649299",
+        "authors": "✠FranzFerdinandⅡ",
+        "gameVersions": [
+          "1.6",
+          "1.7"
+        ]
+      }
+    },
+    {
       "name": "Blood Animations",
       "packageId": "fuu.bloodanimations",
       "steamId": "3228047321",
@@ -12978,6 +13005,25 @@
       }
     },
     {
+      "name": "Devilwoboe Bugs Expansion",
+      "steamId": "3831401122",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831401122",
+      "gameVersions": [
+        "1.6",
+        "1.7"
+      ],
+      "translation": {
+        "name": "Devilwoboe Bugs Expansion RUS",
+        "steamId": "3836971105",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836971105",
+        "authors": "Sinoptick",
+        "gameVersions": [
+          "1.6",
+          "1.7"
+        ]
+      }
+    },
+    {
       "name": "Dignified Departure",
       "packageId": "mrk.dignifieddeparture",
       "steamId": "3790055136",
@@ -15349,6 +15395,50 @@
         "gameVersions": [
           "1.5",
           "1.6"
+        ]
+      }
+    },
+    {
+      "name": "EPrime's Implanner",
+      "packageId": "eprime.implanner",
+      "steamId": "3793988932",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3793988932",
+      "authors": "EPrime",
+      "gameVersions": [
+        "1.6",
+        "1.7"
+      ],
+      "translation": {
+        "name": "EPrime's Implanner rus",
+        "packageId": "menorra.eprime.implanner",
+        "steamId": "3834111323",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834111323",
+        "authors": "Menorra",
+        "gameVersions": [
+          "1.6",
+          "1.7"
+        ]
+      }
+    },
+    {
+      "name": "EPrime's Readouts",
+      "packageId": "mnmr.eprimereadouts",
+      "steamId": "3769342092",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3769342092",
+      "authors": "EPrime",
+      "gameVersions": [
+        "1.6",
+        "1.7"
+      ],
+      "translation": {
+        "name": "EPrime's Readouts RU",
+        "packageId": "menorra.mnmr.eprimereadouts",
+        "steamId": "3834434044",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834434044",
+        "authors": "Menorra",
+        "gameVersions": [
+          "1.6",
+          "1.7"
         ]
       }
     },
@@ -38814,6 +38904,37 @@
       }
     },
     {
+      "name": "Time-release antidepressants",
+      "steamId": "1940655172",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1940655172",
+      "gameVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7"
+      ],
+      "translation": {
+        "name": "Time-release antidepressants RUS",
+        "steamId": "3837014179",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837014179",
+        "authors": "Sinoptick",
+        "gameVersions": [
+          "1.0",
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "1.5",
+          "1.6",
+          "1.7"
+        ]
+      }
+    },
+    {
       "name": "Tiny Workbenchs (Continued)",
       "steamId": "2387981423",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2387981423",
@@ -39449,6 +39570,31 @@
           "1.4",
           "1.5",
           "1.6"
+        ]
+      }
+    },
+    {
+      "name": "Tweaks Galore",
+      "packageId": "neronix17.tweaksgalore",
+      "steamId": "2695164414",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414",
+      "authors": "Neronix17",
+      "gameVersions": [
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7"
+      ],
+      "translation": {
+        "name": "Tweaks Galore RUS",
+        "packageId": "neronix17.tweaksgalore.rus",
+        "steamId": "3231006364",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3231006364",
+        "authors": "Kotobike",
+        "gameVersions": [
+          "1.6",
+          "1.7"
         ]
       }
     },
@@ -43746,33 +43892,17 @@
         "1.7"
       ],
       "translation": {
-        "name": "Vanilla Weapons Expanded Russian Language Pack",
-        "packageId": "OW.RU.Weapons",
-        "steamId": "2126925929",
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2126925929",
+        "name": "Vanilla Weapons Expanded (Remake) Russian Language Pack",
+        "packageId": "OW.RU.WeaponRemake",
+        "steamId": "3676250467",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3676250467",
         "authors": "OliveWizard",
         "gameVersions": [
-          "1.1",
-          "1.2",
-          "1.3",
-          "1.4",
-          "1.5",
           "1.6",
           "1.7"
         ]
       },
       "alternatives": [
-        {
-          "name": "Vanilla Weapons Expanded (Remake) Russian Language Pack",
-          "packageId": "OW.RU.WeaponRemake",
-          "steamId": "3676250467",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3676250467",
-          "authors": "OliveWizard",
-          "gameVersions": [
-            "1.6",
-            "1.7"
-          ]
-        },
         {
           "name": "Rus Vanilla Weapons Expanded",
           "packageId": "Am.Rus.VWE",
@@ -43788,6 +43918,34 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Vanilla Weapons Expanded - Heavy Weapons",
+      "packageId": "vanillaexpanded.vwehw",
+      "steamId": "2329126791",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2329126791",
+      "authors": "Oskar Potocki, Taranchuk",
+      "gameVersions": [
+        "1.5",
+        "1.6",
+        "1.7"
+      ],
+      "translation": {
+        "name": "Vanilla Weapons Expanded Russian Language Pack",
+        "packageId": "OW.RU.Weapons",
+        "steamId": "2126925929",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2126925929",
+        "authors": "OliveWizard",
+        "gameVersions": [
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "1.5",
+          "1.6",
+          "1.7"
+        ]
+      }
     },
     {
       "name": "Vanilla XCOM Weapons",
